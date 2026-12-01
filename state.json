@@ -3,12 +3,54 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2125853628250599730",
-  "lastCheckedAt": "2026-12-01T00:47:31.131Z",
-  "lastSuccessAt": "2026-12-01T00:47:31.131Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 335,
+  "sinceId": "2127649979397525698",
+  "lastCheckedAt": "2026-12-01T16:43:33.877Z",
+  "lastSuccessAt": "2026-12-01T16:43:33.877Z",
+  "lastRunStatus": "checked-9-posts",
+  "postsScanned": 344,
   "matches": [
+    {
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "canonicalId": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "createdAt": "2026-12-01T06:13:50.000Z",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "detectedAt": "2026-12-01T16:43:33.877Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          },
+          "rootPostId": "2127647342405054646",
+          "sources": [
+            {
+              "id": "2127647342405054646",
+              "canonicalId": "2127647342405054646",
+              "text": "Global reset tomorrow around 4pm PST. We're so back",
+              "createdAt": "2026-12-01T06:13:50.000Z",
+              "url": "https://x.com/thsottiaux/status/2127647342405054646",
+              "media": [],
+              "authorUsername": "thsottiaux"
+            }
+          ]
+        }
+      ],
+      "channels": [
+        "feishu",
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-01T16:43:35.736Z"
+    },
     {
       "id": "2125784147889393806",
       "canonicalId": "2125784147889393806",
@@ -406,14 +448,23 @@
     "2125678021848019454": "241bf0287807ad5cebd0718ce24f7869214d31d0c8d02514dfa2961e41bb6f39",
     "2125678401541583217": "0829acaa1a3b5193bca7777d0227ced577149ceb5bdd069d265ae4d084b3ca0b",
     "2125784147889393806": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
-    "2125853628250599730": "6b5790d016ebf63d0312e82650f7121dca62394f9536fe0b60d437633f237fe2"
+    "2125853628250599730": "6b5790d016ebf63d0312e82650f7121dca62394f9536fe0b60d437633f237fe2",
+    "2127630384460668973": "3786ae5c794d75988cc73604a92f98c57d6e3e3c1675bd101664466e7c1249ff",
+    "2127631076126507144": "4b5209eec5946f083a6f940a1fac27d2ba8554a96ed00ebf7473486b663524fa",
+    "2127631427714113678": "6d478119a6e51b4b4ba9cf40d332fd00a105b17bad262fc43dfba4a776466e58",
+    "2127631648766488900": "aa5ba1e795f6070c60f668ad7aa98cdcd8fc76c9598d20b0878420e407cbebf9",
+    "2127632122823549130": "77aba54b19e97fa6b73767eabaafc38fec63ef032a9b9004cf7a08efaa35b423",
+    "2127647342405054646": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+    "2127649228642279840": "c3518bee8020c5155fca23e6ec12099465ae9462625b27436774a0f6461c4476",
+    "2127649353124954552": "64fc24d2858875e22ce1542bc2238cccb48dc121271960ff321276724c9a1af0",
+    "2127649979397525698": "56365264db063de76c316b2656856cb2a92341f9f60c0125b384f15a1bddc63e"
   },
   "latestObservedPost": {
-    "id": "2125853628250599730",
-    "canonicalId": "2125853628250599730",
-    "text": "Banked reset is online",
-    "createdAt": "2026-11-26T07:26:16.000Z",
-    "url": "https://x.com/thsottiaux/status/2125853628250599730",
+    "id": "2127649979397525698",
+    "canonicalId": "2127649979397525698",
+    "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+    "createdAt": "2026-12-01T06:24:19.000Z",
+    "url": "https://x.com/thsottiaux/status/2127649979397525698",
     "media": [],
     "authorUsername": "thsottiaux"
   },
@@ -422,7 +473,8 @@
     "2109812360596865224:reset:preview": true,
     "2109812360596865224:reset:completed": true,
     "2110595484180214059:reset:preview": true,
-    "2110595484180214059:reset:completed": true
+    "2110595484180214059:reset:completed": true,
+    "2127647342405054646:reset:preview": true
   },
   "contextPosts": {
     "2109045392684032299": {
@@ -3483,7 +3535,8 @@
           "altText": null
         }
       ],
-      "authorUsername": "thsottiaux"
+      "authorUsername": "thsottiaux",
+      "quotedPostId": "2123556256392847657"
     },
     "2123612433923051976": {
       "id": "2123612433923051976",
@@ -3809,6 +3862,87 @@
       "text": "Banked reset is online",
       "createdAt": "2026-11-26T07:26:16.000Z",
       "url": "https://x.com/thsottiaux/status/2125853628250599730",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2127630384460668973": {
+      "id": "2127630384460668973",
+      "canonicalId": "2127630384460668973",
+      "text": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally.",
+      "createdAt": "2026-12-01T05:06:27.000Z",
+      "url": "https://x.com/thsottiaux/status/2127630384460668973",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2127631076126507144": {
+      "id": "2127631076126507144",
+      "canonicalId": "2127631076126507144",
+      "text": "@laurensdp @mvanbeirendonck @belfortlabs Congrats!",
+      "createdAt": "2026-12-01T05:09:12.000Z",
+      "url": "https://x.com/thsottiaux/status/2127631076126507144",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2127631427714113678": {
+      "id": "2127631427714113678",
+      "canonicalId": "2127631427714113678",
+      "text": "@willdepue Strawberry?",
+      "createdAt": "2026-12-01T05:10:36.000Z",
+      "url": "https://x.com/thsottiaux/status/2127631427714113678",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2127631648766488900": {
+      "id": "2127631648766488900",
+      "canonicalId": "2127631648766488900",
+      "text": "@rickyfm Let's go. Welcome!!",
+      "createdAt": "2026-12-01T05:11:29.000Z",
+      "url": "https://x.com/thsottiaux/status/2127631648766488900",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2127632122823549130": {
+      "id": "2127632122823549130",
+      "canonicalId": "2127632122823549130",
+      "text": "Should we rebrand Codex to Cursor",
+      "createdAt": "2026-12-01T05:13:22.000Z",
+      "url": "https://x.com/thsottiaux/status/2127632122823549130",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2127647342405054646": {
+      "id": "2127647342405054646",
+      "canonicalId": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "createdAt": "2026-12-01T06:13:50.000Z",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2127649228642279840": {
+      "id": "2127649228642279840",
+      "canonicalId": "2127649228642279840",
+      "text": "@MrTacticalX Nice thumb you've got there",
+      "createdAt": "2026-12-01T06:21:20.000Z",
+      "url": "https://x.com/thsottiaux/status/2127649228642279840",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2127649353124954552": {
+      "id": "2127649353124954552",
+      "canonicalId": "2127649353124954552",
+      "text": "@Voelori Plenty of time",
+      "createdAt": "2026-12-01T06:21:50.000Z",
+      "url": "https://x.com/thsottiaux/status/2127649353124954552",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2127649979397525698": {
+      "id": "2127649979397525698",
+      "canonicalId": "2127649979397525698",
+      "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+      "createdAt": "2026-12-01T06:24:19.000Z",
+      "url": "https://x.com/thsottiaux/status/2127649979397525698",
       "media": [],
       "authorUsername": "thsottiaux"
     }

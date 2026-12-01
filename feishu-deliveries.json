@@ -3,5 +3,10 @@
     "status": "sent",
     "firstAttemptAt": "2026-11-26T05:11:40.128Z",
     "messageId": "om_x100b7f4fb604d0a8dc0437e78c1cb9c"
+  },
+  "a7d06f8622e60adc451b5bd37f255c948bf298947936016b27644c14901fe0b7": {
+    "status": "sent",
+    "firstAttemptAt": "2026-12-01T16:43:34.969Z",
+    "messageId": "om_x100b7fdbddb840a0de8a31db764c6be"
   }
 }

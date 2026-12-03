@@ -3,12 +3,42 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2128040464645542323",
-  "lastCheckedAt": "2026-12-02T14:11:00.579Z",
-  "lastSuccessAt": "2026-12-02T14:11:00.579Z",
-  "lastRunStatus": "checked-5-posts",
-  "postsScanned": 349,
+  "sinceId": "2128395632465576043",
+  "lastCheckedAt": "2026-12-03T16:37:39.890Z",
+  "lastSuccessAt": "2026-12-03T16:37:39.890Z",
+  "lastRunStatus": "checked-7-posts",
+  "postsScanned": 356,
   "matches": [
+    {
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "canonicalId": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "createdAt": "2026-12-03T07:47:17.000Z",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "detectedAt": "2026-12-03T16:37:39.890Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
+          "time": {
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
+            "end": null,
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
+          }
+        }
+      ],
+      "channels": [
+        "feishu",
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-03T16:37:39.899Z"
+    },
     {
       "id": "2127647342405054646",
       "canonicalId": "2127647342405054646",
@@ -462,14 +492,21 @@
     "2127981425240797284": "d31d21a3a1678fcab3eeb74f66015889801e14e175417b0cc438801af511961a",
     "2127987172976529572": "60259ba1cddf14f96dc342d274d5dc14ec2db4c08eae7829c9783e18b18d2462",
     "2127989535388917983": "b074d51caf823d8fd13074f019bf31f84d26d390471349eca89982d2e808fe9a",
-    "2128040464645542323": "65785fcf8371f5eacbe4f13116214d63a745659ebe3f0aee6c7e64378673237d"
+    "2128040464645542323": "65785fcf8371f5eacbe4f13116214d63a745659ebe3f0aee6c7e64378673237d",
+    "2128179727626359204": "1433fc1195f75b71729fc9d9d610805a5c648b20a24f580541401f9b6d28232f",
+    "2128180097371021400": "0a1552a748991498534f6749abf189d7abcf26c34faf86d40cf64b31443bca95",
+    "2128186557094097294": "1340c0452aaa93a414aeb7b3090e445b4a86dfb0d68f79afe647a5f79cfe511a",
+    "2128238343527989714": "72ab61dcdd9c88e8b66b2d6571375d81d62c4a59019b280950630e9aa7715ec3",
+    "2128316342713385357": "fb41b993da1a9d8216202b597d0e73527080e19edd1ef717c47fa5a8c571db95",
+    "2128319517700841793": "d9c42d8a0d1f00d19c742e67ede450d65b28d2c769572684088ec737b024244f",
+    "2128395632465576043": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf"
   },
   "latestObservedPost": {
-    "id": "2128040464645542323",
-    "canonicalId": "2128040464645542323",
-    "text": "@_samirism wonder where this one is going",
-    "createdAt": "2026-12-02T08:15:58.000Z",
-    "url": "https://x.com/thsottiaux/status/2128040464645542323",
+    "id": "2128395632465576043",
+    "canonicalId": "2128395632465576043",
+    "text": "My dot just confirmed that the reset is done",
+    "createdAt": "2026-12-03T07:47:17.000Z",
+    "url": "https://x.com/thsottiaux/status/2128395632465576043",
     "media": [],
     "authorUsername": "thsottiaux"
   },
@@ -3994,6 +4031,69 @@
       "text": "@_samirism wonder where this one is going",
       "createdAt": "2026-12-02T08:15:58.000Z",
       "url": "https://x.com/thsottiaux/status/2128040464645542323",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2128179727626359204": {
+      "id": "2128179727626359204",
+      "canonicalId": "2128179727626359204",
+      "text": "@nikitabier @AviSchiffmann Dire mistake to not look at the metrics dear Nikita",
+      "createdAt": "2026-12-02T17:29:21.000Z",
+      "url": "https://x.com/thsottiaux/status/2128179727626359204",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2128180097371021400": {
+      "id": "2128180097371021400",
+      "canonicalId": "2128180097371021400",
+      "text": "Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).",
+      "createdAt": "2026-12-02T17:30:49.000Z",
+      "url": "https://x.com/thsottiaux/status/2128180097371021400",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2128186557094097294": {
+      "id": "2128186557094097294",
+      "canonicalId": "2128186557094097294",
+      "text": "@rezoundous 👀",
+      "createdAt": "2026-12-02T17:56:29.000Z",
+      "url": "https://x.com/thsottiaux/status/2128186557094097294",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2128238343527989714": {
+      "id": "2128238343527989714",
+      "canonicalId": "2128238343527989714",
+      "text": "@AdamHoltererer At least we break things less",
+      "createdAt": "2026-12-02T21:22:16.000Z",
+      "url": "https://x.com/thsottiaux/status/2128238343527989714",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2128316342713385357": {
+      "id": "2128316342713385357",
+      "canonicalId": "2128316342713385357",
+      "text": "@poteto yw @poteto",
+      "createdAt": "2026-12-03T02:32:12.000Z",
+      "url": "https://x.com/thsottiaux/status/2128316342713385357",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2128319517700841793": {
+      "id": "2128319517700841793",
+      "canonicalId": "2128319517700841793",
+      "text": "@RuhanPonnada @DoorDash Don't forget the icecream",
+      "createdAt": "2026-12-03T02:44:49.000Z",
+      "url": "https://x.com/thsottiaux/status/2128319517700841793",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2128395632465576043": {
+      "id": "2128395632465576043",
+      "canonicalId": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "createdAt": "2026-12-03T07:47:17.000Z",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
       "media": [],
       "authorUsername": "thsottiaux"
     }

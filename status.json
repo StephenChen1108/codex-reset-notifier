@@ -1,52 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T14:11:00.585Z",
+  "updatedAt": "2026-12-03T16:37:39.911Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-02T14:11:00.579Z",
-    "lastSuccessAt": "2026-12-02T14:11:00.579Z",
-    "lastRunStatus": "checked-5-posts"
+    "lastCheckedAt": "2026-12-03T16:37:39.890Z",
+    "lastSuccessAt": "2026-12-03T16:37:39.890Z",
+    "lastRunStatus": "checked-7-posts"
   },
   "latestObservedPost": {
-    "id": "2128040464645542323",
-    "text": "@_samirism wonder where this one is going",
-    "url": "https://x.com/thsottiaux/status/2128040464645542323",
-    "postCreatedAt": "2026-12-02T08:15:58.000Z"
+    "id": "2128395632465576043",
+    "text": "My dot just confirmed that the reset is done",
+    "url": "https://x.com/thsottiaux/status/2128395632465576043",
+    "postCreatedAt": "2026-12-03T07:47:17.000Z"
   },
   "latest": {
     "reset": {
-      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
-      "id": "2127647342405054646",
-      "text": "Global reset tomorrow around 4pm PST. We're so back",
-      "url": "https://x.com/thsottiaux/status/2127647342405054646",
-      "postCreatedAt": "2026-12-01T06:13:50.000Z",
-      "detectedAt": "2026-12-01T16:43:33.877Z",
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "postCreatedAt": "2026-12-03T07:47:17.000Z",
+      "detectedAt": "2026-12-03T16:37:39.890Z",
       "events": [
         {
           "type": "reset",
-          "status": "announced",
-          "evidence": "Global reset tomorrow around 4pm PST",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
           "time": {
-            "kind": "unknown",
-            "start": null,
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
             "end": null,
-            "evidence": "Global reset tomorrow around 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
-          },
-          "rootPostId": "2127647342405054646",
-          "sources": [
-            {
-              "id": "2127647342405054646",
-              "canonicalId": "2127647342405054646",
-              "text": "Global reset tomorrow around 4pm PST. We're so back",
-              "createdAt": "2026-12-01T06:13:50.000Z",
-              "url": "https://x.com/thsottiaux/status/2127647342405054646",
-              "media": [],
-              "authorUsername": "thsottiaux"
-            }
-          ]
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
+          }
         }
       ],
       "deliveryChannels": [
@@ -83,6 +71,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "postCreatedAt": "2026-12-03T07:47:17.000Z",
+      "detectedAt": "2026-12-03T16:37:39.890Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
+          "time": {
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
+            "end": null,
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "feishu"
+      ],
+      "origin": "live"
+    },
     {
       "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
       "id": "2127647342405054646",

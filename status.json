@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T01:47:20.756Z",
+  "updatedAt": "2026-12-10T16:00:45.248Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-10T01:47:20.750Z",
-    "lastSuccessAt": "2026-12-10T01:47:20.750Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-10T16:00:45.239Z",
+    "lastSuccessAt": "2026-12-10T16:00:45.239Z",
+    "lastRunStatus": "checked-1-posts"
   },
   "latestObservedPost": {
-    "id": "2130209164953841732",
-    "text": "Someone said \"big\" on slack, and I agree",
-    "url": "https://x.com/thsottiaux/status/2130209164953841732",
-    "postCreatedAt": "2026-12-08T07:53:36.000Z"
+    "id": "2130890565025968208",
+    "text": "@utsav_sha @OpenAI Welcome!!",
+    "url": "https://x.com/thsottiaux/status/2130890565025968208",
+    "postCreatedAt": "2026-12-10T05:01:15.000Z"
   },
   "latest": {
     "reset": {

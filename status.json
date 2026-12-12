@@ -1,38 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T01:25:05.180Z",
+  "updatedAt": "2026-12-12T15:56:35.498Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-12T01:25:05.160Z",
-    "lastSuccessAt": "2026-12-12T01:25:05.160Z",
-    "lastRunStatus": "checked-15-posts"
+    "lastCheckedAt": "2026-12-12T15:56:35.482Z",
+    "lastSuccessAt": "2026-12-12T15:56:35.482Z",
+    "lastRunStatus": "checked-9-posts"
   },
   "latestObservedPost": {
-    "id": "2131549443787001867",
-    "text": "@Elshayib Efficient, smart, usable. Pick three.",
-    "url": "https://x.com/thsottiaux/status/2131549443787001867",
-    "postCreatedAt": "2026-12-12T00:39:24.000Z"
+    "id": "2131669589620891663",
+    "text": "@synthwavedd Agree. But also GPT-6.3 Astra",
+    "url": "https://x.com/thsottiaux/status/2131669589620891663",
+    "postCreatedAt": "2026-12-12T08:36:49.000Z"
   },
   "latest": {
     "reset": {
-      "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
-      "id": "2131494304573215049",
-      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
-      "url": "https://x.com/thsottiaux/status/2131494304573215049",
-      "postCreatedAt": "2026-12-11T21:00:18.000Z",
-      "detectedAt": "2026-12-12T01:25:05.160Z",
+      "version": "5c063df285b1ede9d67bdb272f476b61903492a3733e1be8f1e6e324a4925875",
+      "id": "2131602423676641488",
+      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "postCreatedAt": "2026-12-12T04:09:55.000Z",
+      "detectedAt": "2026-12-12T15:56:35.481Z",
       "events": [
         {
           "type": "reset",
-          "status": "scheduled",
-          "evidence": "Reset lands by 8pm PST",
+          "status": "completed",
+          "evidence": "Reset landed",
           "time": {
-            "kind": "exact",
-            "start": "2026-12-12T04:00:00.000Z",
+            "kind": "observed",
+            "start": "2026-12-12T04:09:55.000Z",
             "end": null,
-            "evidence": "8pm PST"
+            "evidence": "Reset landed",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
           }
         }
       ],
@@ -70,6 +71,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "5c063df285b1ede9d67bdb272f476b61903492a3733e1be8f1e6e324a4925875",
+      "id": "2131602423676641488",
+      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "postCreatedAt": "2026-12-12T04:09:55.000Z",
+      "detectedAt": "2026-12-12T15:56:35.481Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "Reset landed",
+          "time": {
+            "kind": "observed",
+            "start": "2026-12-12T04:09:55.000Z",
+            "end": null,
+            "evidence": "Reset landed",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "feishu"
+      ],
+      "origin": "live"
+    },
     {
       "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
       "id": "2131494304573215049",

@@ -3,16 +3,17 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2131669589620891663",
-  "lastCheckedAt": "2026-12-12T15:56:35.482Z",
-  "lastSuccessAt": "2026-12-12T15:56:35.482Z",
-  "lastRunStatus": "checked-9-posts",
-  "postsScanned": 394,
+  "sinceId": "2131982894872789205",
+  "lastCheckedAt": "2026-12-13T06:19:31.420Z",
+  "lastSuccessAt": "2026-12-13T06:19:31.420Z",
+  "lastRunStatus": "checked-24-posts",
+  "postsScanned": 418,
   "matches": [
     {
-      "version": "5c063df285b1ede9d67bdb272f476b61903492a3733e1be8f1e6e324a4925875",
       "id": "2131602423676641488",
       "canonicalId": "2131602423676641488",
+      "authorUsername": "thsottiaux",
+      "quotedPostId": "2131494304573215049",
       "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq",
       "createdAt": "2026-12-12T04:09:55.000Z",
       "url": "https://x.com/thsottiaux/status/2131602423676641488",
@@ -25,25 +26,7 @@
           "altText": null
         }
       ],
-      "authorUsername": "thsottiaux",
-      "quotedPostId": "2131494304573215049",
-      "quotedPost": {
-        "id": "2131494304573215049",
-        "canonicalId": "2131494304573215049",
-        "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
-        "createdAt": "2026-12-11T21:00:18.000Z",
-        "url": "https://x.com/thsottiaux/status/2131494304573215049",
-        "media": [
-          {
-            "mediaKey": "2131493575963914240",
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131493575963914240/vid/avc1/1080x1350/NkBbiS6jXaKNL3E6.mp4?tag=29",
-            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131493575963914240/img/gDs3hrRU27I-P7-Z.jpg",
-            "altText": null
-          }
-        ],
-        "authorUsername": "thsottiaux"
-      },
+      "version": "5c063df285b1ede9d67bdb272f476b61903492a3733e1be8f1e6e324a4925875",
       "detectedAt": "2026-12-12T15:56:35.481Z",
       "events": [
         {
@@ -59,11 +42,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-12T15:56:35.487Z",
       "channels": [
         "feishu",
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-12T15:56:35.487Z"
+      ]
     },
     {
       "id": "2131494304573215049",
@@ -630,14 +613,38 @@
     "2131631435949961222": "636640773a5694511568e556ebc8dcf2f03a3aafc556bbe4220324ab2fcb2dc4",
     "2131633993280053410": "852918e9495b2d89ec2b12ffc7c02aba1bc316a5202d32a65cc8bf0e8d56279a",
     "2131634402371518654": "6b31256156d65e4b2c5bea17587fe494daf2b2a92bb118f0957ac4d63132a5be",
-    "2131669589620891663": "08e6d36690a77835b75f7524711e06c6f675785fe4f62cfc404b6581b582fb08"
+    "2131669589620891663": "08e6d36690a77835b75f7524711e06c6f675785fe4f62cfc404b6581b582fb08",
+    "2131814510151516209": "db65216c4decf3d0ea35a457c08829c0d35c2b0e6b1a4b4fe23336cabb534409",
+    "2131820210252587052": "425d0cf1f612066d9049ee92a40489998e57198c2db429e1bacdf8a07658d98b",
+    "2131841555300585796": "07fccf3039886f5625083fc57d65e256e1a66820d6210e478a5f82dc26072d39",
+    "2131843302077170155": "100451a8a85b643617c3a9bdb20075bdda3ac8ba53f1db6ef2c28729c7aa940a",
+    "2131844686365315486": "f679a34b50e1284d41f17d4c3254215ba8129f051c9aa62bbe68de0ce2fdb14a",
+    "2131845506997629286": "5e515b9d7b768a9a0b9eb8a0d4e46fea95e930b818226ce23eb64fce90cc6e3d",
+    "2131846320109609383": "be08c8f15b59af9709f6992d5b2df14680bb8a177ed27cf7d80d5a8a394b4bc8",
+    "2131847312146338241": "66bcbca2a35ce413e51fdb025d8d568134c354e4bfe1c2c754bbe201c0977294",
+    "2131847730192650319": "fc1281de5ddf1f4265bc5fae6686a5fcf16b3491b6a8f229d311edcdd63f201c",
+    "2131850404975788448": "be40cb128ae8e1b475a5a29da97896dece3a22d23589e584a779596f82b70efb",
+    "2131850980224553013": "a6f980bace421f2af998ec9c8930636c01c8807cfab0538a00ff58f322a1f82e",
+    "2131853249791828287": "df5a6854843b66e2aebc2bff30b90f8f84d5921959078ca9861c4769f92e514c",
+    "2131853394289799317": "38635b55bb7fe1e1359eeb893869e1a9cc58a7fe3d72c02c77806f3e619dc156",
+    "2131853803913961561": "810f0eb4dc7b12efc26ef8cbb4ce4ecbb210fff232a00881e1177fd43b70cec7",
+    "2131854610096943282": "4bf6a48c7f4ea7da81d159ab8dbec2bd3fae7c0ba220288cfb75780ca242d143",
+    "2131855528116842838": "7d629c72867c0a85fbb937da4a15b51ec1c77d218faf69f4bf577f151ab34a7a",
+    "2131857045674680493": "0e248d2148c855647daa7c2e489ea982009fa150e3ff18a95d847b8e66352ea6",
+    "2131858253449744552": "455ac7d62161556faea64233b8e758440b555beb06dab14e955b03302c3836ad",
+    "2131869234397696476": "cf56aeec9c812c3d624daff72e08a2eb907fd2ca6970f4a87558e1001203d80b",
+    "2131894742476890201": "f6e938cdbcd615d6a5cc043f88890477a7ce1b7c82b24a7c4c0dec0bdb31a757",
+    "2131944016975696273": "11f9dc69f77314c56bcc14e394ef9a5961f61d684375da9ad4d8587af287207e",
+    "2131976928626381096": "38f8e8c363be1cbaff9bbebb32fe20450946fdc0d0cca010bf717feda886014f",
+    "2131981965352116608": "ab68850ce52e9e0b2c01360ee96987149ebaad78b23dfb7585f009edba4cfb82",
+    "2131982894872789205": "0a87001870cf3431c5f77e1dc9e508ee4f29de5f5c3985b95263f06395b74ae1"
   },
   "latestObservedPost": {
-    "id": "2131669589620891663",
-    "canonicalId": "2131669589620891663",
-    "text": "@synthwavedd Agree. But also GPT-6.3 Astra",
-    "createdAt": "2026-12-12T08:36:49.000Z",
-    "url": "https://x.com/thsottiaux/status/2131669589620891663",
+    "id": "2131982894872789205",
+    "canonicalId": "2131982894872789205",
+    "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+    "createdAt": "2026-12-13T05:21:47.000Z",
+    "url": "https://x.com/thsottiaux/status/2131982894872789205",
     "media": [],
     "authorUsername": "thsottiaux"
   },
@@ -4592,6 +4599,240 @@
       "text": "@synthwavedd Agree. But also GPT-6.3 Astra",
       "createdAt": "2026-12-12T08:36:49.000Z",
       "url": "https://x.com/thsottiaux/status/2131669589620891663",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131814510151516209": {
+      "id": "2131814510151516209",
+      "canonicalId": "2131814510151516209",
+      "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.",
+      "createdAt": "2026-12-12T18:12:41.000Z",
+      "url": "https://x.com/thsottiaux/status/2131814510151516209",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131820210252587052": {
+      "id": "2131820210252587052",
+      "canonicalId": "2131820210252587052",
+      "text": "@ritu_twts Which reasoning effort are you using? Really recommend low or medium regardless.",
+      "createdAt": "2026-12-12T18:35:20.000Z",
+      "url": "https://x.com/thsottiaux/status/2131820210252587052",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131841555300585796": {
+      "id": "2131841555300585796",
+      "canonicalId": "2131841555300585796",
+      "text": "@xQc This was meant to be. DM",
+      "createdAt": "2026-12-12T20:00:09.000Z",
+      "url": "https://x.com/thsottiaux/status/2131841555300585796",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131843302077170155": {
+      "id": "2131843302077170155",
+      "canonicalId": "2131843302077170155",
+      "text": "@synthwavedd We were not really trying before in this category",
+      "createdAt": "2026-12-12T20:07:05.000Z",
+      "url": "https://x.com/thsottiaux/status/2131843302077170155",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131844686365315486": {
+      "id": "2131844686365315486",
+      "canonicalId": "2131844686365315486",
+      "text": "@The_Alex Lore accurate hair",
+      "createdAt": "2026-12-12T20:12:35.000Z",
+      "url": "https://x.com/thsottiaux/status/2131844686365315486",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131845506997629286": {
+      "id": "2131845506997629286",
+      "canonicalId": "2131845506997629286",
+      "text": "Math is everwhere",
+      "createdAt": "2026-12-12T20:15:51.000Z",
+      "url": "https://x.com/thsottiaux/status/2131845506997629286",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131846320109609383": {
+      "id": "2131846320109609383",
+      "canonicalId": "2131846320109609383",
+      "text": "@ishuagra02 First we had GPT-6.3 Astra, then it helped with the rest",
+      "createdAt": "2026-12-12T20:19:05.000Z",
+      "url": "https://x.com/thsottiaux/status/2131846320109609383",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131847312146338241": {
+      "id": "2131847312146338241",
+      "canonicalId": "2131847312146338241",
+      "text": "@WesRoth Godspeed",
+      "createdAt": "2026-12-12T20:23:01.000Z",
+      "url": "https://x.com/thsottiaux/status/2131847312146338241",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131847730192650319": {
+      "id": "2131847730192650319",
+      "canonicalId": "2131847730192650319",
+      "text": "@LexnLin ?",
+      "createdAt": "2026-12-12T20:24:41.000Z",
+      "url": "https://x.com/thsottiaux/status/2131847730192650319",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131850404975788448": {
+      "id": "2131850404975788448",
+      "canonicalId": "2131850404975788448",
+      "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
+      "createdAt": "2026-12-12T20:35:19.000Z",
+      "url": "https://x.com/thsottiaux/status/2131850404975788448",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131850980224553013": {
+      "id": "2131850980224553013",
+      "canonicalId": "2131850980224553013",
+      "text": "@markvalorian It can run for weeks",
+      "createdAt": "2026-12-12T20:37:36.000Z",
+      "url": "https://x.com/thsottiaux/status/2131850980224553013",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131853249791828287": {
+      "id": "2131853249791828287",
+      "canonicalId": "2131853249791828287",
+      "text": "This was not real, but now it's real with GPT-6.3 Astra",
+      "createdAt": "2026-12-12T20:46:37.000Z",
+      "url": "https://x.com/thsottiaux/status/2131853249791828287",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131853394289799317": {
+      "id": "2131853394289799317",
+      "canonicalId": "2131853394289799317",
+      "text": "@SamuelAlbanie London!",
+      "createdAt": "2026-12-12T20:47:11.000Z",
+      "url": "https://x.com/thsottiaux/status/2131853394289799317",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131853803913961561": {
+      "id": "2131853803913961561",
+      "canonicalId": "2131853803913961561",
+      "text": "@chooi_jeq Did you run it on fast on API?",
+      "createdAt": "2026-12-12T20:48:49.000Z",
+      "url": "https://x.com/thsottiaux/status/2131853803913961561",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131854610096943282": {
+      "id": "2131854610096943282",
+      "canonicalId": "2131854610096943282",
+      "text": "@PawelHuryn Get Daybreak access",
+      "createdAt": "2026-12-12T20:52:01.000Z",
+      "url": "https://x.com/thsottiaux/status/2131854610096943282",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131855528116842838": {
+      "id": "2131855528116842838",
+      "canonicalId": "2131855528116842838",
+      "text": "@arena @OpenAI @AnthropicAI https://t.co/LS3fJ7SbGW",
+      "createdAt": "2026-12-12T20:55:40.000Z",
+      "url": "https://x.com/thsottiaux/status/2131855528116842838",
+      "media": [
+        {
+          "mediaKey": "2131855518528598016",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZXfTI5acAA3Dud.jpg?name=orig",
+          "previewImageUrl": null,
+          "altText": null
+        }
+      ],
+      "authorUsername": "thsottiaux"
+    },
+    "2131857045674680493": {
+      "id": "2131857045674680493",
+      "canonicalId": "2131857045674680493",
+      "text": "Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...",
+      "createdAt": "2026-12-12T21:01:42.000Z",
+      "url": "https://x.com/thsottiaux/status/2131857045674680493",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131858253449744552": {
+      "id": "2131858253449744552",
+      "canonicalId": "2131858253449744552",
+      "text": "@cbot_build 1h?",
+      "createdAt": "2026-12-12T21:06:30.000Z",
+      "url": "https://x.com/thsottiaux/status/2131858253449744552",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131869234397696476": {
+      "id": "2131869234397696476",
+      "canonicalId": "2131869234397696476",
+      "text": "Speeds are back within target. Go wild.",
+      "createdAt": "2026-12-12T21:50:08.000Z",
+      "url": "https://x.com/thsottiaux/status/2131869234397696476",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "quotedPostId": "2131814510151516209"
+    },
+    "2131894742476890201": {
+      "id": "2131894742476890201",
+      "canonicalId": "2131894742476890201",
+      "text": "@ajambrosino Oh no",
+      "createdAt": "2026-12-12T23:31:29.000Z",
+      "url": "https://x.com/thsottiaux/status/2131894742476890201",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131944016975696273": {
+      "id": "2131944016975696273",
+      "canonicalId": "2131944016975696273",
+      "text": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already.\"",
+      "createdAt": "2026-12-13T02:47:17.000Z",
+      "url": "https://x.com/thsottiaux/status/2131944016975696273",
+      "media": [
+        {
+          "mediaKey": "2131943414463926272",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131943414463926272/vid/avc1/1080x1350/XAd2z4eXkjf8_FBW.mp4?tag=29",
+          "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131943414463926272/img/ptUjY55BG6NEeNFE.jpg",
+          "altText": null
+        }
+      ],
+      "authorUsername": "thsottiaux",
+      "quotedPostId": "2131857045674680493"
+    },
+    "2131976928626381096": {
+      "id": "2131976928626381096",
+      "canonicalId": "2131976928626381096",
+      "text": "@nevrekaraishwa2 $",
+      "createdAt": "2026-12-13T04:58:04.000Z",
+      "url": "https://x.com/thsottiaux/status/2131976928626381096",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131981965352116608": {
+      "id": "2131981965352116608",
+      "canonicalId": "2131981965352116608",
+      "text": "@kimmonismus The 3X is permanent on GPT-6.3 Astra.",
+      "createdAt": "2026-12-13T05:18:05.000Z",
+      "url": "https://x.com/thsottiaux/status/2131981965352116608",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2131982894872789205": {
+      "id": "2131982894872789205",
+      "canonicalId": "2131982894872789205",
+      "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+      "createdAt": "2026-12-13T05:21:47.000Z",
+      "url": "https://x.com/thsottiaux/status/2131982894872789205",
       "media": [],
       "authorUsername": "thsottiaux"
     }

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T15:56:35.498Z",
+  "updatedAt": "2026-12-13T06:19:31.429Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-12T15:56:35.482Z",
-    "lastSuccessAt": "2026-12-12T15:56:35.482Z",
-    "lastRunStatus": "checked-9-posts"
+    "lastCheckedAt": "2026-12-13T06:19:31.420Z",
+    "lastSuccessAt": "2026-12-13T06:19:31.420Z",
+    "lastRunStatus": "checked-24-posts"
   },
   "latestObservedPost": {
-    "id": "2131669589620891663",
-    "text": "@synthwavedd Agree. But also GPT-6.3 Astra",
-    "url": "https://x.com/thsottiaux/status/2131669589620891663",
-    "postCreatedAt": "2026-12-12T08:36:49.000Z"
+    "id": "2131982894872789205",
+    "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+    "url": "https://x.com/thsottiaux/status/2131982894872789205",
+    "postCreatedAt": "2026-12-13T05:21:47.000Z"
   },
   "latest": {
     "reset": {

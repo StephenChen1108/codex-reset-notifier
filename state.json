@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2131982894872789205",
-  "lastCheckedAt": "2026-12-13T06:19:31.420Z",
-  "lastSuccessAt": "2026-12-13T06:19:31.420Z",
-  "lastRunStatus": "checked-24-posts",
-  "postsScanned": 418,
+  "sinceId": "2132228983186162023",
+  "lastCheckedAt": "2026-12-13T21:59:31.007Z",
+  "lastSuccessAt": "2026-12-13T21:59:31.007Z",
+  "lastRunStatus": "checked-5-posts",
+  "postsScanned": 423,
   "matches": [
     {
       "id": "2131602423676641488",
@@ -637,14 +637,19 @@
     "2131944016975696273": "11f9dc69f77314c56bcc14e394ef9a5961f61d684375da9ad4d8587af287207e",
     "2131976928626381096": "38f8e8c363be1cbaff9bbebb32fe20450946fdc0d0cca010bf717feda886014f",
     "2131981965352116608": "ab68850ce52e9e0b2c01360ee96987149ebaad78b23dfb7585f009edba4cfb82",
-    "2131982894872789205": "0a87001870cf3431c5f77e1dc9e508ee4f29de5f5c3985b95263f06395b74ae1"
+    "2131982894872789205": "0a87001870cf3431c5f77e1dc9e508ee4f29de5f5c3985b95263f06395b74ae1",
+    "2132177882277662828": "174149b930935950f14f6be9b171e6c22210cc408e8ddcfbb6b35486d05bfcb5",
+    "2132228353155649680": "3e66d3524c449efb0fe1d74efd88eb7e4272b9512d30aa65f1231835ebfcbf3a",
+    "2132228425872199909": "f721ea8e680ec76737e3e528aef0d38d52083f2b4db274366dc8316072f391cf",
+    "2132228712339001574": "0f3581c4c0757758fa98ebfbd7c2d53b844030b55004afe8c49da565e019e2f2",
+    "2132228983186162023": "b22f0454403e49a910ec14452a5141dfcde13d12ef0190864c55cde79a39bc74"
   },
   "latestObservedPost": {
-    "id": "2131982894872789205",
-    "canonicalId": "2131982894872789205",
-    "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
-    "createdAt": "2026-12-13T05:21:47.000Z",
-    "url": "https://x.com/thsottiaux/status/2131982894872789205",
+    "id": "2132228983186162023",
+    "canonicalId": "2132228983186162023",
+    "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
+    "createdAt": "2026-12-13T21:39:39.000Z",
+    "url": "https://x.com/thsottiaux/status/2132228983186162023",
     "media": [],
     "authorUsername": "thsottiaux"
   },
@@ -4833,6 +4838,51 @@
       "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
       "createdAt": "2026-12-13T05:21:47.000Z",
       "url": "https://x.com/thsottiaux/status/2131982894872789205",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132177882277662828": {
+      "id": "2132177882277662828",
+      "canonicalId": "2132177882277662828",
+      "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+      "createdAt": "2026-12-13T18:16:35.000Z",
+      "url": "https://x.com/thsottiaux/status/2132177882277662828",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132228353155649680": {
+      "id": "2132228353155649680",
+      "canonicalId": "2132228353155649680",
+      "text": "@aryanshipsstuff yw",
+      "createdAt": "2026-12-13T21:37:08.000Z",
+      "url": "https://x.com/thsottiaux/status/2132228353155649680",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132228425872199909": {
+      "id": "2132228425872199909",
+      "canonicalId": "2132228425872199909",
+      "text": "@vulnix0x4 Enjoy",
+      "createdAt": "2026-12-13T21:37:26.000Z",
+      "url": "https://x.com/thsottiaux/status/2132228425872199909",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132228712339001574": {
+      "id": "2132228712339001574",
+      "canonicalId": "2132228712339001574",
+      "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+      "createdAt": "2026-12-13T21:38:34.000Z",
+      "url": "https://x.com/thsottiaux/status/2132228712339001574",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132228983186162023": {
+      "id": "2132228983186162023",
+      "canonicalId": "2132228983186162023",
+      "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
+      "createdAt": "2026-12-13T21:39:39.000Z",
+      "url": "https://x.com/thsottiaux/status/2132228983186162023",
       "media": [],
       "authorUsername": "thsottiaux"
     }

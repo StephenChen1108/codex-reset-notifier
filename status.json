@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T06:19:31.429Z",
+  "updatedAt": "2026-12-13T21:59:31.014Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-13T06:19:31.420Z",
-    "lastSuccessAt": "2026-12-13T06:19:31.420Z",
-    "lastRunStatus": "checked-24-posts"
+    "lastCheckedAt": "2026-12-13T21:59:31.007Z",
+    "lastSuccessAt": "2026-12-13T21:59:31.007Z",
+    "lastRunStatus": "checked-5-posts"
   },
   "latestObservedPost": {
-    "id": "2131982894872789205",
-    "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
-    "url": "https://x.com/thsottiaux/status/2131982894872789205",
-    "postCreatedAt": "2026-12-13T05:21:47.000Z"
+    "id": "2132228983186162023",
+    "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
+    "url": "https://x.com/thsottiaux/status/2132228983186162023",
+    "postCreatedAt": "2026-12-13T21:39:39.000Z"
   },
   "latest": {
     "reset": {

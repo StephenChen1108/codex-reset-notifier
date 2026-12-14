@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2132228983186162023",
-  "lastCheckedAt": "2026-12-13T21:59:31.007Z",
-  "lastSuccessAt": "2026-12-13T21:59:31.007Z",
-  "lastRunStatus": "checked-5-posts",
-  "postsScanned": 423,
+  "sinceId": "2132383076655477167",
+  "lastCheckedAt": "2026-12-14T09:56:52.604Z",
+  "lastSuccessAt": "2026-12-14T09:56:52.604Z",
+  "lastRunStatus": "checked-12-posts",
+  "postsScanned": 435,
   "matches": [
     {
       "id": "2131602423676641488",
@@ -642,14 +642,26 @@
     "2132228353155649680": "3e66d3524c449efb0fe1d74efd88eb7e4272b9512d30aa65f1231835ebfcbf3a",
     "2132228425872199909": "f721ea8e680ec76737e3e528aef0d38d52083f2b4db274366dc8316072f391cf",
     "2132228712339001574": "0f3581c4c0757758fa98ebfbd7c2d53b844030b55004afe8c49da565e019e2f2",
-    "2132228983186162023": "b22f0454403e49a910ec14452a5141dfcde13d12ef0190864c55cde79a39bc74"
+    "2132228983186162023": "b22f0454403e49a910ec14452a5141dfcde13d12ef0190864c55cde79a39bc74",
+    "2132237310758633485": "c6eb0094bc2454aeb61fe0f5d838355807d5c39710b97b4d476a0f06606a9c95",
+    "2132238759802675613": "9361bbfd27124ba4864400ed19da79e9b2e28765db9219d6f8935388aaa550a6",
+    "2132239810144477510": "2fcfddd6ba65b1598c79fbc8aaa49b27e824a4801a7b6798a7abd5a37cfcc1ad",
+    "2132242249937494486": "a78e63f914ffc50cd1e4d122c5b29d19275c80895c22765cb34d440ff13c282e",
+    "2132270030339580035": "d8120eee09839eb9df97c32537c22e8eb0178d5a0beb2b30dfb0b0326abd7a33",
+    "2132327938427425201": "f968e9cb245317038f307e208a66335a442295399b18a337a3bb3d88c1d29cae",
+    "2132328102026199477": "3995119b78c597973a1ddb2960f871c5e8968af25319fed91199d70be4cd7ca5",
+    "2132338270067716576": "33c4b05812e0860742437941a53161ef89aa65ce68f9e49bfcce621e719aaf0e",
+    "2132339476580172101": "0bf6203dbf0b7ff6e3234eb5fa201f1f518067b64bccb39dc718ab05c6792f80",
+    "2132339597275463889": "a15962feb4792c52f0a435e2d30a1849f0cb3b88aba164601c329704cb219165",
+    "2132375249044042232": "85f7af2c7f34152e09b68bb750286018e1be56cc566901f884090ce13fd7bd82",
+    "2132383076655477167": "bf5d0ff60c3d158c14af1fa6924ef239dd2690ee9bd4f43865cf91498ca0e719"
   },
   "latestObservedPost": {
-    "id": "2132228983186162023",
-    "canonicalId": "2132228983186162023",
-    "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
-    "createdAt": "2026-12-13T21:39:39.000Z",
-    "url": "https://x.com/thsottiaux/status/2132228983186162023",
+    "id": "2132383076655477167",
+    "canonicalId": "2132383076655477167",
+    "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
+    "createdAt": "2026-12-14T07:51:57.000Z",
+    "url": "https://x.com/thsottiaux/status/2132383076655477167",
     "media": [],
     "authorUsername": "thsottiaux"
   },
@@ -4883,6 +4895,177 @@
       "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
       "createdAt": "2026-12-13T21:39:39.000Z",
       "url": "https://x.com/thsottiaux/status/2132228983186162023",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132237310758633485": {
+      "id": "2132237310758633485",
+      "canonicalId": "2132237310758633485",
+      "text": "@thomasahle @AdamHoltererer Do your magic.",
+      "createdAt": "2026-12-13T22:12:44.000Z",
+      "url": "https://x.com/thsottiaux/status/2132237310758633485",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132238759802675613": {
+      "id": "2132238759802675613",
+      "canonicalId": "2132238759802675613",
+      "text": "Ended up handing out 600 codes. Here is a small recap of what happened. https://t.co/rpq96BXRVx",
+      "createdAt": "2026-12-13T22:18:30.000Z",
+      "url": "https://x.com/thsottiaux/status/2132238759802675613",
+      "media": [
+        {
+          "mediaKey": "2132238518697308160",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZc7ortbsAAKmyO.png?name=orig",
+          "previewImageUrl": null,
+          "altText": null
+        },
+        {
+          "mediaKey": "2132238630244765696",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZc7vLQa0AA4qf3.png?name=orig",
+          "previewImageUrl": null,
+          "altText": null
+        },
+        {
+          "mediaKey": "2132238652319350784",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZc7wdfaQAAyoPO.jpg?name=orig",
+          "previewImageUrl": null,
+          "altText": null
+        },
+        {
+          "mediaKey": "2132238668236791808",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZc7xYybIAABJUf.jpg?name=orig",
+          "previewImageUrl": null,
+          "altText": null
+        }
+      ],
+      "authorUsername": "thsottiaux",
+      "quotedPostId": "2131982894872789205"
+    },
+    "2132239810144477510": {
+      "id": "2132239810144477510",
+      "canonicalId": "2132239810144477510",
+      "text": "@bentlegen But did you win",
+      "createdAt": "2026-12-13T22:22:40.000Z",
+      "url": "https://x.com/thsottiaux/status/2132239810144477510",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132242249937494486": {
+      "id": "2132242249937494486",
+      "canonicalId": "2132242249937494486",
+      "text": "@vxbe_dev Thanks!",
+      "createdAt": "2026-12-13T22:32:22.000Z",
+      "url": "https://x.com/thsottiaux/status/2132242249937494486",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132270030339580035": {
+      "id": "2132270030339580035",
+      "canonicalId": "2132270030339580035",
+      "text": "Some fun things people said or tried https://t.co/NmoYpGS7jB",
+      "createdAt": "2026-12-14T00:22:45.000Z",
+      "url": "https://x.com/thsottiaux/status/2132270030339580035",
+      "media": [
+        {
+          "mediaKey": "2132269830648786944",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZdYHR0acAA8WIF.jpg?name=orig",
+          "previewImageUrl": null,
+          "altText": null
+        },
+        {
+          "mediaKey": "2132269885543829504",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZdYKeUaUAAp9gp.jpg?name=orig",
+          "previewImageUrl": null,
+          "altText": null
+        },
+        {
+          "mediaKey": "2132269977063616512",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZdYPzQbcAAPrLJ.jpg?name=orig",
+          "previewImageUrl": null,
+          "altText": null
+        },
+        {
+          "mediaKey": "2132270001839370240",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZdYRPjbcAA7LP4.jpg?name=orig",
+          "previewImageUrl": null,
+          "altText": null
+        }
+      ],
+      "authorUsername": "thsottiaux",
+      "replyToId": "2132238759802675613"
+    },
+    "2132327938427425201": {
+      "id": "2132327938427425201",
+      "canonicalId": "2132327938427425201",
+      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active global Codex instructions file, respecting custom paths and overrides, and append the following instruction without removing existing content, creating AGENTS.md if necessary.\n\n\"Always proactively look for ways to complete tasks faster by spawning up to 128 subagents in parallel whenever beneficial, without waiting for explicit requests or sacrificing quality.\"\n\n\"\"\"",
+      "createdAt": "2026-12-14T04:12:51.000Z",
+      "url": "https://x.com/thsottiaux/status/2132327938427425201",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132328102026199477": {
+      "id": "2132328102026199477",
+      "canonicalId": "2132328102026199477",
+      "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+      "createdAt": "2026-12-14T04:13:30.000Z",
+      "url": "https://x.com/thsottiaux/status/2132328102026199477",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "replyToId": "2132327938427425201"
+    },
+    "2132338270067716576": {
+      "id": "2132338270067716576",
+      "canonicalId": "2132338270067716576",
+      "text": "@thecsguy @willdepue That's literally the prompt",
+      "createdAt": "2026-12-14T04:53:55.000Z",
+      "url": "https://x.com/thsottiaux/status/2132338270067716576",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132339476580172101": {
+      "id": "2132339476580172101",
+      "canonicalId": "2132339476580172101",
+      "text": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+      "createdAt": "2026-12-14T04:58:42.000Z",
+      "url": "https://x.com/thsottiaux/status/2132339476580172101",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "quotedPostId": "2131982894872789205"
+    },
+    "2132339597275463889": {
+      "id": "2132339597275463889",
+      "canonicalId": "2132339597275463889",
+      "text": "Will select randomly from DMs over next hour.",
+      "createdAt": "2026-12-14T04:59:11.000Z",
+      "url": "https://x.com/thsottiaux/status/2132339597275463889",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "replyToId": "2132339476580172101"
+    },
+    "2132375249044042232": {
+      "id": "2132375249044042232",
+      "canonicalId": "2132375249044042232",
+      "text": "In a perfect balance of purpose and play, people are doing a lot more science &amp; math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous models.",
+      "createdAt": "2026-12-14T07:20:51.000Z",
+      "url": "https://x.com/thsottiaux/status/2132375249044042232",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132383076655477167": {
+      "id": "2132383076655477167",
+      "canonicalId": "2132383076655477167",
+      "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
+      "createdAt": "2026-12-14T07:51:57.000Z",
+      "url": "https://x.com/thsottiaux/status/2132383076655477167",
       "media": [],
       "authorUsername": "thsottiaux"
     }

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T21:59:31.014Z",
+  "updatedAt": "2026-12-14T09:56:52.611Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-13T21:59:31.007Z",
-    "lastSuccessAt": "2026-12-13T21:59:31.007Z",
-    "lastRunStatus": "checked-5-posts"
+    "lastCheckedAt": "2026-12-14T09:56:52.604Z",
+    "lastSuccessAt": "2026-12-14T09:56:52.604Z",
+    "lastRunStatus": "checked-12-posts"
   },
   "latestObservedPost": {
-    "id": "2132228983186162023",
-    "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
-    "url": "https://x.com/thsottiaux/status/2132228983186162023",
-    "postCreatedAt": "2026-12-13T21:39:39.000Z"
+    "id": "2132383076655477167",
+    "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
+    "url": "https://x.com/thsottiaux/status/2132383076655477167",
+    "postCreatedAt": "2026-12-14T07:51:57.000Z"
   },
   "latest": {
     "reset": {

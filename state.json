@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2132383076655477167",
-  "lastCheckedAt": "2026-12-14T09:56:52.604Z",
-  "lastSuccessAt": "2026-12-14T09:56:52.604Z",
-  "lastRunStatus": "checked-12-posts",
-  "postsScanned": 435,
+  "sinceId": "2132596901283504283",
+  "lastCheckedAt": "2026-12-15T07:30:45.770Z",
+  "lastSuccessAt": "2026-12-15T07:30:45.770Z",
+  "lastRunStatus": "checked-20-posts",
+  "postsScanned": 455,
   "matches": [
     {
       "id": "2131602423676641488",
@@ -654,14 +654,34 @@
     "2132339476580172101": "0bf6203dbf0b7ff6e3234eb5fa201f1f518067b64bccb39dc718ab05c6792f80",
     "2132339597275463889": "a15962feb4792c52f0a435e2d30a1849f0cb3b88aba164601c329704cb219165",
     "2132375249044042232": "85f7af2c7f34152e09b68bb750286018e1be56cc566901f884090ce13fd7bd82",
-    "2132383076655477167": "bf5d0ff60c3d158c14af1fa6924ef239dd2690ee9bd4f43865cf91498ca0e719"
+    "2132383076655477167": "bf5d0ff60c3d158c14af1fa6924ef239dd2690ee9bd4f43865cf91498ca0e719",
+    "2132540349994438860": "68afec191aab45f34e846494e429fcdbe9585d399c33ef7222d50ccf5d88d9d8",
+    "2132540379354513494": "2c46fce1d2f3e0b92dd55a5e8383a652bfaf56aed2b0cc5986bbbe800853c7a8",
+    "2132541833914044430": "7571b16215a23d490456d3cb45c7b92fcde3af77836093efa2155baa42204257",
+    "2132541970656772548": "75d2963487d747c5789659b605624990472f7b80dd92688a8c72a10713cff429",
+    "2132542087426179517": "6641c006f6c99d3704d70afce692d6bd5113bc2dc87f4351d2ff072192761133",
+    "2132542694396481771": "3118501e71a40729deceeca4a73f4a6c62b3ac239c559039ec72b7e5dc516fc2",
+    "2132542840286879982": "6ccb7c85875914b59fd0063c4641c4a451a9d32fcb310f47d280510e4c43685d",
+    "2132548351048712385": "6af54afd28bf024664c1f48e42257a26c20ed2ea6e9f015a3f51e35379ca4939",
+    "2132548537225527550": "00d4952df5256c5d7653b001d61ff44fa6c08a13d14f255a321d48c8588a5dd4",
+    "2132557034906361913": "41d54c9bb8fe2b993abadcc2cbeb2798f35f3c6523778057b3b29d003c1b1402",
+    "2132557741764010469": "83d2081c8fc9600f761560c08fc35cf98d387063128f06ca6df75aae9351bbf4",
+    "2132558049995010532": "303feffcf21e950a67fd0d2b4d203ecce842c7a48f5f8954b2b4d2426b78d61c",
+    "2132577238361264469": "e1753f1bb0fedc5c08ee8b942fb0a085438ccaffcf09d978b34724133710a189",
+    "2132578560808534415": "bed7cc7639483aa4730dbb2cb2d7a3f6d2ffa3164d8f12325fde6c652d548030",
+    "2132579380165849579": "04206a4f2bd27d23ca81610659c724ab2bdaf28bbfd0fd12a2363dbb206f5bc0",
+    "2132580017188319690": "8f74c7addd7920262fefdfb168843689e81c5260d64c939c5dd5eff48f39cf5c",
+    "2132592848302477620": "2bd166a830969882c1bbec48e19637243a8bcc7f7ac431595b74be45f7a066da",
+    "2132596609179623500": "e4a4134e5839c6a4a5d0ee485ca175eaf2f8196da0cdf2408343274dedbe2a69",
+    "2132596687625691515": "d8a4e748e46c2034484ad61a68a00f7722efa5e27561b793e03fece11516e468",
+    "2132596901283504283": "60cc33d0e5caf46d02b309852a87e6ee483a9ed11d8ddefdc615ce08d2b20ea1"
   },
   "latestObservedPost": {
-    "id": "2132383076655477167",
-    "canonicalId": "2132383076655477167",
-    "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
-    "createdAt": "2026-12-14T07:51:57.000Z",
-    "url": "https://x.com/thsottiaux/status/2132383076655477167",
+    "id": "2132596901283504283",
+    "canonicalId": "2132596901283504283",
+    "text": "@signulll Fixed today with chat &amp; work merging",
+    "createdAt": "2026-12-14T22:01:37.000Z",
+    "url": "https://x.com/thsottiaux/status/2132596901283504283",
     "media": [],
     "authorUsername": "thsottiaux"
   },
@@ -674,6 +694,15 @@
     "2127647342405054646:reset:preview": true
   },
   "contextPosts": {
+    "2106610099720720811": {
+      "id": "2106610099720720811",
+      "canonicalId": "2106610099720720811",
+      "text": "All right, we’re locking in. Only things being worked on are simplifications, more efficiency for more usage, groundbreaking features or new models. \n\nSometimes you have to invest ahead of the curve, but feedback is clear that you all want things to get simpler. On it.",
+      "createdAt": "2026-10-04T04:59:21.000Z",
+      "url": "https://x.com/thsottiaux/status/2106610099720720811",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
     "2109045392684032299": {
       "id": "2109045392684032299",
       "canonicalId": "2109045392684032299",
@@ -5066,6 +5095,198 @@
       "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
       "createdAt": "2026-12-14T07:51:57.000Z",
       "url": "https://x.com/thsottiaux/status/2132383076655477167",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132540349994438860": {
+      "id": "2132540349994438860",
+      "canonicalId": "2132540349994438860",
+      "text": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is coming to chat!",
+      "createdAt": "2026-12-14T18:16:54.000Z",
+      "url": "https://x.com/thsottiaux/status/2132540349994438860",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132540379354513494": {
+      "id": "2132540379354513494",
+      "canonicalId": "2132540379354513494",
+      "text": "Rolling out to Pro today, and Plus and Business over the next few days.",
+      "createdAt": "2026-12-14T18:17:01.000Z",
+      "url": "https://x.com/thsottiaux/status/2132540379354513494",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "replyToId": "2132540349994438860"
+    },
+    "2132541833914044430": {
+      "id": "2132541833914044430",
+      "canonicalId": "2132541833914044430",
+      "text": "@MinaGawargious Congrats, that's the merged experience",
+      "createdAt": "2026-12-14T18:22:48.000Z",
+      "url": "https://x.com/thsottiaux/status/2132541833914044430",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132541970656772548": {
+      "id": "2132541970656772548",
+      "canonicalId": "2132541970656772548",
+      "text": "The team wants another round of feedback on Daybreak. Do you use the plugin or the models? What could be better?",
+      "createdAt": "2026-12-14T18:23:21.000Z",
+      "url": "https://x.com/thsottiaux/status/2132541970656772548",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132542087426179517": {
+      "id": "2132542087426179517",
+      "canonicalId": "2132542087426179517",
+      "text": "@Kappaemmedev yw",
+      "createdAt": "2026-12-14T18:23:49.000Z",
+      "url": "https://x.com/thsottiaux/status/2132542087426179517",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132542694396481771": {
+      "id": "2132542694396481771",
+      "canonicalId": "2132542694396481771",
+      "text": "@Octoberry Do something good with it!",
+      "createdAt": "2026-12-14T18:26:13.000Z",
+      "url": "https://x.com/thsottiaux/status/2132542694396481771",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132542840286879982": {
+      "id": "2132542840286879982",
+      "canonicalId": "2132542840286879982",
+      "text": "Livestream at 11am PST. Something fast.",
+      "createdAt": "2026-12-14T18:26:48.000Z",
+      "url": "https://x.com/thsottiaux/status/2132542840286879982",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132548351048712385": {
+      "id": "2132548351048712385",
+      "canonicalId": "2132548351048712385",
+      "text": "@iyejinhand https://t.co/qm2iy4svMA",
+      "createdAt": "2026-12-14T18:48:42.000Z",
+      "url": "https://x.com/thsottiaux/status/2132548351048712385",
+      "media": [
+        {
+          "mediaKey": "2132548344665051136",
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZhVa7YbkAAjEWM.png?name=orig",
+          "previewImageUrl": null,
+          "altText": null
+        }
+      ],
+      "authorUsername": "thsottiaux"
+    },
+    "2132548537225527550": {
+      "id": "2132548537225527550",
+      "canonicalId": "2132548537225527550",
+      "text": "@Bluethenics Instant is unlimited",
+      "createdAt": "2026-12-14T18:49:26.000Z",
+      "url": "https://x.com/thsottiaux/status/2132548537225527550",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132557034906361913": {
+      "id": "2132557034906361913",
+      "canonicalId": "2132557034906361913",
+      "text": "Skydive",
+      "createdAt": "2026-12-14T19:23:12.000Z",
+      "url": "https://x.com/thsottiaux/status/2132557034906361913",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132557741764010469": {
+      "id": "2132557741764010469",
+      "canonicalId": "2132557741764010469",
+      "text": "https://t.co/zixovW0m1S",
+      "createdAt": "2026-12-14T19:26:01.000Z",
+      "url": "https://x.com/thsottiaux/status/2132557741764010469",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "replyToId": "2132557034906361913"
+    },
+    "2132558049995010532": {
+      "id": "2132558049995010532",
+      "canonicalId": "2132558049995010532",
+      "text": "Available on all Pro &amp; Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+      "createdAt": "2026-12-14T19:27:14.000Z",
+      "url": "https://x.com/thsottiaux/status/2132558049995010532",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "replyToId": "2132557034906361913"
+    },
+    "2132577238361264469": {
+      "id": "2132577238361264469",
+      "canonicalId": "2132577238361264469",
+      "text": "@romainhuet Iconic moment",
+      "createdAt": "2026-12-14T20:43:29.000Z",
+      "url": "https://x.com/thsottiaux/status/2132577238361264469",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132578560808534415": {
+      "id": "2132578560808534415",
+      "canonicalId": "2132578560808534415",
+      "text": "@imjustnewatai Don't worry, you'll do it again. But we'll keep going",
+      "createdAt": "2026-12-14T20:48:44.000Z",
+      "url": "https://x.com/thsottiaux/status/2132578560808534415",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132579380165849579": {
+      "id": "2132579380165849579",
+      "canonicalId": "2132579380165849579",
+      "text": "48 days later\n\nNarrator: It turns out, they indeed had locked in.",
+      "createdAt": "2026-12-14T20:52:00.000Z",
+      "url": "https://x.com/thsottiaux/status/2132579380165849579",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "quotedPostId": "2106610099720720811"
+    },
+    "2132580017188319690": {
+      "id": "2132580017188319690",
+      "canonicalId": "2132580017188319690",
+      "text": "@LukeTsiaras @simonw @emollick @bcherny Thanks for saying it",
+      "createdAt": "2026-12-14T20:54:32.000Z",
+      "url": "https://x.com/thsottiaux/status/2132580017188319690",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132592848302477620": {
+      "id": "2132592848302477620",
+      "canonicalId": "2132592848302477620",
+      "text": "@zemnmez Internal codename was superduperfastmagic",
+      "createdAt": "2026-12-14T21:45:31.000Z",
+      "url": "https://x.com/thsottiaux/status/2132592848302477620",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132596609179623500": {
+      "id": "2132596609179623500",
+      "canonicalId": "2132596609179623500",
+      "text": "@adonis_singh Hope so",
+      "createdAt": "2026-12-14T22:00:28.000Z",
+      "url": "https://x.com/thsottiaux/status/2132596609179623500",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132596687625691515": {
+      "id": "2132596687625691515",
+      "canonicalId": "2132596687625691515",
+      "text": "@adonis_singh No tricks",
+      "createdAt": "2026-12-14T22:00:46.000Z",
+      "url": "https://x.com/thsottiaux/status/2132596687625691515",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132596901283504283": {
+      "id": "2132596901283504283",
+      "canonicalId": "2132596901283504283",
+      "text": "@signulll Fixed today with chat &amp; work merging",
+      "createdAt": "2026-12-14T22:01:37.000Z",
+      "url": "https://x.com/thsottiaux/status/2132596901283504283",
       "media": [],
       "authorUsername": "thsottiaux"
     }

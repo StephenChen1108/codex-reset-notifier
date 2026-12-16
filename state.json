@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2132596901283504283",
-  "lastCheckedAt": "2026-12-15T07:30:45.770Z",
-  "lastSuccessAt": "2026-12-15T07:30:45.770Z",
-  "lastRunStatus": "checked-20-posts",
-  "postsScanned": 455,
+  "sinceId": "2133034930909409477",
+  "lastCheckedAt": "2026-12-16T03:07:30.144Z",
+  "lastSuccessAt": "2026-12-16T03:07:30.144Z",
+  "lastRunStatus": "checked-4-posts",
+  "postsScanned": 459,
   "matches": [
     {
       "id": "2131602423676641488",
@@ -674,14 +674,18 @@
     "2132592848302477620": "2bd166a830969882c1bbec48e19637243a8bcc7f7ac431595b74be45f7a066da",
     "2132596609179623500": "e4a4134e5839c6a4a5d0ee485ca175eaf2f8196da0cdf2408343274dedbe2a69",
     "2132596687625691515": "d8a4e748e46c2034484ad61a68a00f7722efa5e27561b793e03fece11516e468",
-    "2132596901283504283": "60cc33d0e5caf46d02b309852a87e6ee483a9ed11d8ddefdc615ce08d2b20ea1"
+    "2132596901283504283": "60cc33d0e5caf46d02b309852a87e6ee483a9ed11d8ddefdc615ce08d2b20ea1",
+    "2132860519732462030": "09abb45402cc911a6dc85c6915c046a533802941343b2f550b1293316d90f458",
+    "2132943121143239029": "3276530bc4560b8bef45cb2cfa59e0e0703b208946c11ba020d1a015af5af789",
+    "2132943667291984182": "ae7c1823abe315c35f9e3a8ac8b63080800c44cb04f8ef8e55e036752c482ba2",
+    "2133034930909409477": "8e68c713054843a7065f339fdf7469747bbf4bcad0ac13bf0e7186b610b34b92"
   },
   "latestObservedPost": {
-    "id": "2132596901283504283",
-    "canonicalId": "2132596901283504283",
-    "text": "@signulll Fixed today with chat &amp; work merging",
-    "createdAt": "2026-12-14T22:01:37.000Z",
-    "url": "https://x.com/thsottiaux/status/2132596901283504283",
+    "id": "2133034930909409477",
+    "canonicalId": "2133034930909409477",
+    "text": "@Nonsolay Plot twist would be that top left is also a model",
+    "createdAt": "2026-12-16T03:02:12.000Z",
+    "url": "https://x.com/thsottiaux/status/2133034930909409477",
     "media": [],
     "authorUsername": "thsottiaux"
   },
@@ -5287,6 +5291,42 @@
       "text": "@signulll Fixed today with chat &amp; work merging",
       "createdAt": "2026-12-14T22:01:37.000Z",
       "url": "https://x.com/thsottiaux/status/2132596901283504283",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132860519732462030": {
+      "id": "2132860519732462030",
+      "canonicalId": "2132860519732462030",
+      "text": "@johnennis No, we did not.",
+      "createdAt": "2026-12-15T15:29:09.000Z",
+      "url": "https://x.com/thsottiaux/status/2132860519732462030",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132943121143239029": {
+      "id": "2132943121143239029",
+      "canonicalId": "2132943121143239029",
+      "text": "Skydive + GPT-6.3 Astra in persistent mode",
+      "createdAt": "2026-12-15T20:57:22.000Z",
+      "url": "https://x.com/thsottiaux/status/2132943121143239029",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2132943667291984182": {
+      "id": "2132943667291984182",
+      "canonicalId": "2132943667291984182",
+      "text": "@mert_gulsun Cool setup",
+      "createdAt": "2026-12-15T20:59:33.000Z",
+      "url": "https://x.com/thsottiaux/status/2132943667291984182",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2133034930909409477": {
+      "id": "2133034930909409477",
+      "canonicalId": "2133034930909409477",
+      "text": "@Nonsolay Plot twist would be that top left is also a model",
+      "createdAt": "2026-12-16T03:02:12.000Z",
+      "url": "https://x.com/thsottiaux/status/2133034930909409477",
       "media": [],
       "authorUsername": "thsottiaux"
     }

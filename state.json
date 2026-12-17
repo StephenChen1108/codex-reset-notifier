@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2133473420990136781",
-  "lastCheckedAt": "2026-12-17T08:50:30.576Z",
-  "lastSuccessAt": "2026-12-17T08:50:30.576Z",
-  "lastRunStatus": "failed-1",
-  "postsScanned": 465,
+  "sinceId": "2133642033437065443",
+  "lastCheckedAt": "2026-12-17T19:55:08.669Z",
+  "lastSuccessAt": "2026-12-17T19:55:08.669Z",
+  "lastRunStatus": "checked-1-posts",
+  "postsScanned": 466,
   "matches": [
     {
       "id": "2131602423676641488",
@@ -684,16 +684,17 @@
     "2133467480266011127": "e19e70418b0a8f55baa54b1392a965e9a343121d09366b93b4e2eb1f0b7d5beb",
     "2133468075425227139": "45d9de6431b1d54ddc44dc1f5f4d167fb2c002f51a5fa70f44b44ceadd436027",
     "2133468245072163001": "c1ca6d22adc2c9098903719a31bbe50e1e47360f471dfbad9156d327fefc47fc",
-    "2133473420990136781": "334c365505385f4406e49e3e2c5f842ea93488e2ae9b9f7fb0d010db4056840c"
+    "2133473420990136781": "334c365505385f4406e49e3e2c5f842ea93488e2ae9b9f7fb0d010db4056840c",
+    "2133642033437065443": "bf5d9f6999f547ada66b3e5cb4196f627a769acee71c6878bacd6a9727b7ef92"
   },
   "latestObservedPost": {
-    "id": "2133473420990136781",
-    "canonicalId": "2133473420990136781",
-    "authorUsername": "thsottiaux",
-    "text": "@bcherny Maybe we should all take 2 months off",
-    "createdAt": "2026-12-17T08:04:36.000Z",
-    "url": "https://x.com/thsottiaux/status/2133473420990136781",
-    "media": []
+    "id": "2133642033437065443",
+    "canonicalId": "2133642033437065443",
+    "text": "Send this to your admin",
+    "createdAt": "2026-12-17T19:14:36.000Z",
+    "url": "https://x.com/thsottiaux/status/2133642033437065443",
+    "media": [],
+    "authorUsername": "thsottiaux"
   },
   "eventParserVersion": 6,
   "announcementSeen": {
@@ -5395,6 +5396,15 @@
       "text": "@bcherny Maybe we should all take 2 months off",
       "createdAt": "2026-12-17T08:04:36.000Z",
       "url": "https://x.com/thsottiaux/status/2133473420990136781",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2133642033437065443": {
+      "id": "2133642033437065443",
+      "canonicalId": "2133642033437065443",
+      "text": "Send this to your admin",
+      "createdAt": "2026-12-17T19:14:36.000Z",
+      "url": "https://x.com/thsottiaux/status/2133642033437065443",
       "media": [],
       "authorUsername": "thsottiaux"
     }

@@ -6,7 +6,7 @@
   "sinceId": "2133735828254077216",
   "lastCheckedAt": "2026-12-18T15:26:16.987Z",
   "lastSuccessAt": "2026-12-18T15:26:16.987Z",
-  "lastRunStatus": "checked-0-posts",
+  "lastRunStatus": "failed-1",
   "postsScanned": 467,
   "matches": [
     {
@@ -691,11 +691,11 @@
   "latestObservedPost": {
     "id": "2133735828254077216",
     "canonicalId": "2133735828254077216",
+    "authorUsername": "thsottiaux",
     "text": "So many tokens, such little time",
     "createdAt": "2026-12-18T01:27:19.000Z",
     "url": "https://x.com/thsottiaux/status/2133735828254077216",
-    "media": [],
-    "authorUsername": "thsottiaux"
+    "media": []
   },
   "eventParserVersion": 6,
   "announcementSeen": {

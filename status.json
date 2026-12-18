@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T23:25:06.895Z",
+  "updatedAt": "2026-12-18T02:37:34.677Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-17T23:25:06.889Z",
-    "lastSuccessAt": "2026-12-17T23:25:06.889Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-18T02:37:34.671Z",
+    "lastSuccessAt": "2026-12-18T02:37:34.671Z",
+    "lastRunStatus": "checked-1-posts"
   },
   "latestObservedPost": {
-    "id": "2133642033437065443",
-    "text": "Send this to your admin",
-    "url": "https://x.com/thsottiaux/status/2133642033437065443",
-    "postCreatedAt": "2026-12-17T19:14:36.000Z"
+    "id": "2133735828254077216",
+    "text": "So many tokens, such little time",
+    "url": "https://x.com/thsottiaux/status/2133735828254077216",
+    "postCreatedAt": "2026-12-18T01:27:19.000Z"
   },
   "latest": {
     "reset": {

@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2134177924639232227",
-  "lastCheckedAt": "2026-12-19T14:37:41.866Z",
-  "lastSuccessAt": "2026-12-19T14:37:41.866Z",
-  "lastRunStatus": "checked-0-posts",
-  "postsScanned": 478,
+  "sinceId": "2134354170841055365",
+  "lastCheckedAt": "2026-12-19T18:50:52.791Z",
+  "lastSuccessAt": "2026-12-19T18:50:52.791Z",
+  "lastRunStatus": "checked-1-posts",
+  "postsScanned": 479,
   "matches": [
     {
       "id": "2134162240869916889",
@@ -727,14 +727,15 @@
     "2134162240869916889": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
     "2134177160902721911": "fba938a54d8738ff31b9a8456582a91595e46f9d50844de161b4256d2e324b85",
     "2134177788513161531": "3c0ca42c586fc5f2c02b7559e377674f2600545617d4c82b24d688b5190511c4",
-    "2134177924639232227": "fcf5fbc20388766649cc719652d045cf9a0bf41e1c7d727664dad921d23146f4"
+    "2134177924639232227": "fcf5fbc20388766649cc719652d045cf9a0bf41e1c7d727664dad921d23146f4",
+    "2134354170841055365": "b4d4a2d3e3cc4ea275d91e887d4dd1f2643d50eebf2e2fca71ec0ffa415f3793"
   },
   "latestObservedPost": {
-    "id": "2134177924639232227",
-    "canonicalId": "2134177924639232227",
-    "text": "@_samirism Fav update",
-    "createdAt": "2026-12-19T06:44:02.000Z",
-    "url": "https://x.com/thsottiaux/status/2134177924639232227",
+    "id": "2134354170841055365",
+    "canonicalId": "2134354170841055365",
+    "text": "@AdamHoltererer Didn't expect it to be #1",
+    "createdAt": "2026-12-19T18:24:23.000Z",
+    "url": "https://x.com/thsottiaux/status/2134354170841055365",
     "media": [],
     "authorUsername": "thsottiaux"
   },
@@ -5563,6 +5564,15 @@
       "text": "@_samirism Fav update",
       "createdAt": "2026-12-19T06:44:02.000Z",
       "url": "https://x.com/thsottiaux/status/2134177924639232227",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2134354170841055365": {
+      "id": "2134354170841055365",
+      "canonicalId": "2134354170841055365",
+      "text": "@AdamHoltererer Didn't expect it to be #1",
+      "createdAt": "2026-12-19T18:24:23.000Z",
+      "url": "https://x.com/thsottiaux/status/2134354170841055365",
       "media": [],
       "authorUsername": "thsottiaux"
     }

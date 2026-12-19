@@ -4,20 +4,20 @@
   "keyword": "reset",
   "userId": "1953337039510003712",
   "sinceId": "2134177924639232227",
-  "lastCheckedAt": "2026-12-19T08:35:41.978Z",
-  "lastSuccessAt": "2026-12-19T08:35:41.978Z",
-  "lastRunStatus": "checked-5-posts",
+  "lastCheckedAt": "2026-12-19T14:37:41.866Z",
+  "lastSuccessAt": "2026-12-19T14:37:41.866Z",
+  "lastRunStatus": "checked-0-posts",
   "postsScanned": 478,
   "matches": [
     {
-      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",
       "canonicalId": "2134162240869916889",
+      "authorUsername": "thsottiaux",
       "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
       "createdAt": "2026-12-19T05:41:43.000Z",
       "url": "https://x.com/thsottiaux/status/2134162240869916889",
       "media": [],
-      "authorUsername": "thsottiaux",
+      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "detectedAt": "2026-12-19T08:35:41.977Z",
       "events": [
         {
@@ -33,11 +33,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-19T08:35:41.983Z",
       "channels": [
         "feishu",
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-19T08:35:41.983Z"
+      ]
     },
     {
       "id": "2131602423676641488",

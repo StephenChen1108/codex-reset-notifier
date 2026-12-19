@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T02:37:08.574Z",
+  "updatedAt": "2026-12-19T08:35:42.000Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-19T02:37:08.568Z",
-    "lastSuccessAt": "2026-12-19T02:37:08.568Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-19T08:35:41.978Z",
+    "lastSuccessAt": "2026-12-19T08:35:41.978Z",
+    "lastRunStatus": "checked-5-posts"
   },
   "latestObservedPost": {
-    "id": "2134015428137558171",
-    "text": "@AdamHoltererer Persistent is persistent. Mild shock.",
-    "url": "https://x.com/thsottiaux/status/2134015428137558171",
-    "postCreatedAt": "2026-12-18T19:58:20.000Z"
+    "id": "2134177924639232227",
+    "text": "@_samirism Fav update",
+    "url": "https://x.com/thsottiaux/status/2134177924639232227",
+    "postCreatedAt": "2026-12-19T06:44:02.000Z"
   },
   "latest": {
     "reset": {
-      "version": "5c063df285b1ede9d67bdb272f476b61903492a3733e1be8f1e6e324a4925875",
-      "id": "2131602423676641488",
-      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq",
-      "url": "https://x.com/thsottiaux/status/2131602423676641488",
-      "postCreatedAt": "2026-12-12T04:09:55.000Z",
-      "detectedAt": "2026-12-12T15:56:35.481Z",
+      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
+      "id": "2134162240869916889",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "postCreatedAt": "2026-12-19T05:41:43.000Z",
+      "detectedAt": "2026-12-19T08:35:41.977Z",
       "events": [
         {
           "type": "reset",
-          "status": "completed",
-          "evidence": "Reset landed",
+          "status": "announced",
+          "evidence": "Reset landing tomorrow by 4pm PST",
           "time": {
-            "kind": "observed",
-            "start": "2026-12-12T04:09:55.000Z",
+            "kind": "unknown",
+            "start": null,
             "end": null,
-            "evidence": "Reset landed",
-            "note": "使用公告发布时间；不代表账户实际到账时刻"
+            "evidence": "Reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
           }
         }
       ],
@@ -71,6 +71,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
+      "id": "2134162240869916889",
+      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "postCreatedAt": "2026-12-19T05:41:43.000Z",
+      "detectedAt": "2026-12-19T08:35:41.977Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Reset landing tomorrow by 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "feishu"
+      ],
+      "origin": "live"
+    },
     {
       "version": "5c063df285b1ede9d67bdb272f476b61903492a3733e1be8f1e6e324a4925875",
       "id": "2131602423676641488",

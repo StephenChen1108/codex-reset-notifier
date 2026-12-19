@@ -6,7 +6,7 @@
   "sinceId": "2134354170841055365",
   "lastCheckedAt": "2026-12-19T18:50:52.791Z",
   "lastSuccessAt": "2026-12-19T18:50:52.791Z",
-  "lastRunStatus": "checked-1-posts",
+  "lastRunStatus": "failed-1",
   "postsScanned": 479,
   "matches": [
     {
@@ -733,11 +733,11 @@
   "latestObservedPost": {
     "id": "2134354170841055365",
     "canonicalId": "2134354170841055365",
+    "authorUsername": "thsottiaux",
     "text": "@AdamHoltererer Didn't expect it to be #1",
     "createdAt": "2026-12-19T18:24:23.000Z",
     "url": "https://x.com/thsottiaux/status/2134354170841055365",
-    "media": [],
-    "authorUsername": "thsottiaux"
+    "media": []
   },
   "eventParserVersion": 6,
   "announcementSeen": {

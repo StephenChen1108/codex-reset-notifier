@@ -6,7 +6,7 @@
   "sinceId": "2134922280706945312",
   "lastCheckedAt": "2026-12-21T08:18:12.769Z",
   "lastSuccessAt": "2026-12-21T08:18:12.769Z",
-  "lastRunStatus": "checked-2-posts",
+  "lastRunStatus": "failed-1",
   "postsScanned": 488,
   "matches": [
     {
@@ -742,11 +742,11 @@
   "latestObservedPost": {
     "id": "2134922280706945312",
     "canonicalId": "2134922280706945312",
+    "authorUsername": "thsottiaux",
     "text": "@Justrandomsfuff No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.",
     "createdAt": "2026-12-21T08:01:51.000Z",
     "url": "https://x.com/thsottiaux/status/2134922280706945312",
-    "media": [],
-    "authorUsername": "thsottiaux"
+    "media": []
   },
   "eventParserVersion": 6,
   "announcementSeen": {

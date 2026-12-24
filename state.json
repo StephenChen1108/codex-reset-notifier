@@ -6,7 +6,7 @@
   "sinceId": "2135615064686363040",
   "lastCheckedAt": "2026-12-23T20:04:46.678Z",
   "lastSuccessAt": "2026-12-23T20:04:46.678Z",
-  "lastRunStatus": "checked-4-posts",
+  "lastRunStatus": "failed-1",
   "postsScanned": 510,
   "matches": [
     {
@@ -764,6 +764,7 @@
   "latestObservedPost": {
     "id": "2135615064686363040",
     "canonicalId": "2135615064686363040",
+    "authorUsername": "thsottiaux",
     "text": "@lucas_builds https://t.co/0EnggJ1HZH",
     "createdAt": "2026-12-23T05:54:43.000Z",
     "url": "https://x.com/thsottiaux/status/2135615064686363040",
@@ -775,8 +776,7 @@
         "previewImageUrl": null,
         "altText": null
       }
-    ],
-    "authorUsername": "thsottiaux"
+    ]
   },
   "eventParserVersion": 6,
   "announcementSeen": {

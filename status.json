@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T19:04:58.565Z",
+  "updatedAt": "2026-12-25T23:24:57.732Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-25T19:04:58.559Z",
-    "lastSuccessAt": "2026-12-25T19:04:58.559Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-25T23:24:57.692Z",
+    "lastSuccessAt": "2026-12-25T23:24:57.692Z",
+    "lastRunStatus": "checked-5-posts"
   },
   "latestObservedPost": {
-    "id": "2136217819234935272",
-    "text": "@Lumixlvow @niodev_ Yes",
-    "url": "https://x.com/thsottiaux/status/2136217819234935272",
-    "postCreatedAt": "2026-12-24T21:49:51.000Z"
+    "id": "2136595292728484104",
+    "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+    "url": "https://x.com/thsottiaux/status/2136595292728484104",
+    "postCreatedAt": "2026-12-25T22:49:48.000Z"
   },
   "latest": {
     "reset": {
-      "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
-      "id": "2134162240869916889",
-      "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
-      "url": "https://x.com/thsottiaux/status/2134162240869916889",
-      "postCreatedAt": "2026-12-19T05:41:43.000Z",
-      "detectedAt": "2026-12-19T08:35:41.977Z",
+      "version": "46bd728c25ffee74464b7ca3fb229c89bd0083ce5d79eb12e488d00dc34a87ba",
+      "id": "2136595292728484104",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "postCreatedAt": "2026-12-25T22:49:48.000Z",
+      "detectedAt": "2026-12-25T23:24:57.692Z",
       "events": [
         {
           "type": "reset",
           "status": "announced",
-          "evidence": "Reset landing tomorrow by 4pm PST",
+          "evidence": "Second reset landing tomorrow by 4pm PST",
           "time": {
             "kind": "unknown",
             "start": null,
             "end": null,
-            "evidence": "Reset landing tomorrow by 4pm PST",
+            "evidence": "Second reset landing tomorrow by 4pm PST",
             "note": "同一事件包含多个时间，需要核对原文"
           }
         }
@@ -71,6 +71,57 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "46bd728c25ffee74464b7ca3fb229c89bd0083ce5d79eb12e488d00dc34a87ba",
+      "id": "2136595292728484104",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "postCreatedAt": "2026-12-25T22:49:48.000Z",
+      "detectedAt": "2026-12-25T23:24:57.692Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Second reset landing tomorrow by 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Second reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "feishu"
+      ],
+      "origin": "live"
+    },
+    {
+      "version": "9e5abd16fbdfbccea22313d055efd08c7548f57acf57cd65272ebd968744ddd1",
+      "id": "2136547424890200433",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "postCreatedAt": "2026-12-25T19:39:35.000Z",
+      "detectedAt": "2026-12-25T23:24:57.690Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands before 1pm PST today",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-25T21:00:00.000Z",
+            "end": null,
+            "evidence": "1pm PST today"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "feishu"
+      ],
+      "origin": "live"
+    },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",

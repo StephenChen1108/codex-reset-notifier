@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T19:59:50.322Z",
+  "updatedAt": "2026-12-25T00:03:57.596Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-24T19:59:50.204Z",
-    "lastSuccessAt": "2026-12-24T19:59:50.204Z",
-    "lastRunStatus": "checked-0-posts"
+    "lastCheckedAt": "2026-12-25T00:03:57.584Z",
+    "lastSuccessAt": "2026-12-25T00:03:57.584Z",
+    "lastRunStatus": "checked-1-posts"
   },
   "latestObservedPost": {
-    "id": "2135894450614550969",
-    "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
-    "url": "https://x.com/thsottiaux/status/2135894450614550969",
-    "postCreatedAt": "2026-12-24T00:24:54.000Z"
+    "id": "2136217819234935272",
+    "text": "@Lumixlvow @niodev_ Yes",
+    "url": "https://x.com/thsottiaux/status/2136217819234935272",
+    "postCreatedAt": "2026-12-24T21:49:51.000Z"
   },
   "latest": {
     "reset": {

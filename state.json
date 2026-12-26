@@ -6,28 +6,19 @@
   "sinceId": "2136595292728484104",
   "lastCheckedAt": "2026-12-25T23:24:57.692Z",
   "lastSuccessAt": "2026-12-25T23:24:57.692Z",
-  "lastRunStatus": "checked-5-posts",
+  "lastRunStatus": "failed-1",
   "postsScanned": 523,
   "matches": [
     {
-      "version": "46bd728c25ffee74464b7ca3fb229c89bd0083ce5d79eb12e488d00dc34a87ba",
       "id": "2136595292728484104",
       "canonicalId": "2136595292728484104",
+      "authorUsername": "thsottiaux",
+      "quotedPostId": "2136547424890200433",
       "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
       "createdAt": "2026-12-25T22:49:48.000Z",
       "url": "https://x.com/thsottiaux/status/2136595292728484104",
       "media": [],
-      "authorUsername": "thsottiaux",
-      "quotedPostId": "2136547424890200433",
-      "quotedPost": {
-        "id": "2136547424890200433",
-        "canonicalId": "2136547424890200433",
-        "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
-        "createdAt": "2026-12-25T19:39:35.000Z",
-        "url": "https://x.com/thsottiaux/status/2136547424890200433",
-        "media": [],
-        "authorUsername": "thsottiaux"
-      },
+      "version": "46bd728c25ffee74464b7ca3fb229c89bd0083ce5d79eb12e488d00dc34a87ba",
       "detectedAt": "2026-12-25T23:24:57.692Z",
       "events": [
         {
@@ -43,22 +34,22 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-25T23:24:57.712Z",
       "channels": [
         "feishu",
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-25T23:24:57.712Z"
+      ]
     },
     {
-      "version": "9e5abd16fbdfbccea22313d055efd08c7548f57acf57cd65272ebd968744ddd1",
       "id": "2136547424890200433",
       "canonicalId": "2136547424890200433",
+      "authorUsername": "thsottiaux",
+      "replyToId": "2136546208084885541",
       "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
       "createdAt": "2026-12-25T19:39:35.000Z",
       "url": "https://x.com/thsottiaux/status/2136547424890200433",
       "media": [],
-      "authorUsername": "thsottiaux",
-      "replyToId": "2136546208084885541",
+      "version": "9e5abd16fbdfbccea22313d055efd08c7548f57acf57cd65272ebd968744ddd1",
       "detectedAt": "2026-12-25T23:24:57.690Z",
       "events": [
         {
@@ -73,11 +64,11 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-25T23:24:57.698Z",
       "channels": [
         "feishu",
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-25T23:24:57.698Z"
+      ]
     },
     {
       "id": "2134162240869916889",
@@ -847,21 +838,12 @@
   "latestObservedPost": {
     "id": "2136595292728484104",
     "canonicalId": "2136595292728484104",
+    "authorUsername": "thsottiaux",
+    "quotedPostId": "2136547424890200433",
     "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
     "createdAt": "2026-12-25T22:49:48.000Z",
     "url": "https://x.com/thsottiaux/status/2136595292728484104",
-    "media": [],
-    "authorUsername": "thsottiaux",
-    "quotedPostId": "2136547424890200433",
-    "quotedPost": {
-      "id": "2136547424890200433",
-      "canonicalId": "2136547424890200433",
-      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
-      "createdAt": "2026-12-25T19:39:35.000Z",
-      "url": "https://x.com/thsottiaux/status/2136547424890200433",
-      "media": [],
-      "authorUsername": "thsottiaux"
-    }
+    "media": []
   },
   "eventParserVersion": 6,
   "announcementSeen": {

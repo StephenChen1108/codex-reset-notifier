@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T03:15:38.439Z",
+  "updatedAt": "2026-12-26T10:19:19.185Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-25T23:24:57.692Z",
-    "lastSuccessAt": "2026-12-25T23:24:57.692Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-26T10:19:19.143Z",
+    "lastSuccessAt": "2026-12-26T10:19:19.143Z",
+    "lastRunStatus": "checked-4-posts"
   },
   "latestObservedPost": {
-    "id": "2136595292728484104",
-    "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
-    "url": "https://x.com/thsottiaux/status/2136595292728484104",
-    "postCreatedAt": "2026-12-25T22:49:48.000Z"
+    "id": "2136714611739308541",
+    "text": "@zhoushuijie @kimmonismus Watch me",
+    "url": "https://x.com/thsottiaux/status/2136714611739308541",
+    "postCreatedAt": "2026-12-26T06:43:56.000Z"
   },
   "latest": {
     "reset": {

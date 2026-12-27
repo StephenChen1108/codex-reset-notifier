@@ -1,39 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T23:51:39.898Z",
+  "updatedAt": "2026-12-27T03:46:54.110Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-26T10:19:19.143Z",
-    "lastSuccessAt": "2026-12-26T10:19:19.143Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2026-12-27T03:46:54.090Z",
+    "lastSuccessAt": "2026-12-27T03:46:54.090Z",
+    "lastRunStatus": "checked-12-posts"
   },
   "latestObservedPost": {
-    "id": "2136714611739308541",
-    "text": "@zhoushuijie @kimmonismus Watch me",
-    "url": "https://x.com/thsottiaux/status/2136714611739308541",
-    "postCreatedAt": "2026-12-26T06:43:56.000Z"
+    "id": "2137032230476333092",
+    "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+    "url": "https://x.com/thsottiaux/status/2137032230476333092",
+    "postCreatedAt": "2026-12-27T03:46:02.000Z"
   },
   "latest": {
     "reset": {
-      "version": "46bd728c25ffee74464b7ca3fb229c89bd0083ce5d79eb12e488d00dc34a87ba",
-      "id": "2136595292728484104",
-      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
-      "url": "https://x.com/thsottiaux/status/2136595292728484104",
-      "postCreatedAt": "2026-12-25T22:49:48.000Z",
-      "detectedAt": "2026-12-25T23:24:57.692Z",
+      "version": "99689b5c423aef2e2e30330209411c80934603b1a2b5e07bc4fffa42b3c63d8c",
+      "id": "2136995950824673692",
+      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "postCreatedAt": "2026-12-27T01:21:52.000Z",
+      "detectedAt": "2026-12-27T03:46:54.090Z",
       "events": [
         {
           "type": "reset",
-          "status": "announced",
-          "evidence": "Second reset landing tomorrow by 4pm PST",
+          "status": "completed",
+          "evidence": "Plus reset got a bit stuck, but done now",
           "time": {
-            "kind": "unknown",
-            "start": null,
+            "kind": "exact",
+            "start": "2026-12-27T01:21:52.000Z",
             "end": null,
-            "evidence": "Second reset landing tomorrow by 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
+            "evidence": "now"
           }
         }
       ],
@@ -71,6 +70,31 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "99689b5c423aef2e2e30330209411c80934603b1a2b5e07bc4fffa42b3c63d8c",
+      "id": "2136995950824673692",
+      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "postCreatedAt": "2026-12-27T01:21:52.000Z",
+      "detectedAt": "2026-12-27T03:46:54.090Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "Plus reset got a bit stuck, but done now",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-27T01:21:52.000Z",
+            "end": null,
+            "evidence": "now"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "feishu"
+      ],
+      "origin": "live"
+    },
     {
       "version": "46bd728c25ffee74464b7ca3fb229c89bd0083ce5d79eb12e488d00dc34a87ba",
       "id": "2136595292728484104",

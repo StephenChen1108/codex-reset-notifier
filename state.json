@@ -6,7 +6,7 @@
   "sinceId": "2137338978378641753",
   "lastCheckedAt": "2026-12-28T08:49:45.658Z",
   "lastSuccessAt": "2026-12-28T08:49:45.658Z",
-  "lastRunStatus": "checked-1-posts",
+  "lastRunStatus": "failed-1",
   "postsScanned": 540,
   "matches": [
     {
@@ -885,11 +885,11 @@
   "latestObservedPost": {
     "id": "2137338978378641753",
     "canonicalId": "2137338978378641753",
+    "authorUsername": "thsottiaux",
     "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
     "createdAt": "2026-12-28T00:04:56.000Z",
     "url": "https://x.com/thsottiaux/status/2137338978378641753",
-    "media": [],
-    "authorUsername": "thsottiaux"
+    "media": []
   },
   "eventParserVersion": 6,
   "announcementSeen": {

@@ -3,12 +3,71 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2137338978378641753",
-  "lastCheckedAt": "2026-12-28T08:49:45.658Z",
-  "lastSuccessAt": "2026-12-28T08:49:45.658Z",
-  "lastRunStatus": "failed-1",
-  "postsScanned": 540,
+  "sinceId": "2137718503365054966",
+  "lastCheckedAt": "2026-12-29T02:35:14.294Z",
+  "lastSuccessAt": "2026-12-29T02:35:14.294Z",
+  "lastRunStatus": "checked-4-posts",
+  "postsScanned": 544,
   "matches": [
+    {
+      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+      "id": "2137714741552595054",
+      "canonicalId": "2137714741552595054",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "createdAt": "2026-12-29T00:58:05.000Z",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "detectedAt": "2026-12-29T02:35:14.294Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "@mgeorgi We will reset again tomorrow",
+          "time": {
+            "kind": "date",
+            "start": "2026-12-29T08:58:05.000Z",
+            "end": "2026-12-30T08:58:05.000Z",
+            "evidence": "tomorrow",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "channels": [
+        "feishu",
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-29T02:35:14.310Z"
+    },
+    {
+      "version": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+      "id": "2137685978311720999",
+      "canonicalId": "2137685978311720999",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "createdAt": "2026-12-28T23:03:48.000Z",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "detectedAt": "2026-12-29T02:35:14.287Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-29T00:00:00.000Z",
+            "end": null,
+            "evidence": "4pm PST"
+          }
+        }
+      ],
+      "channels": [
+        "feishu",
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-29T02:35:14.299Z"
+    },
     {
       "id": "2136995950824673692",
       "canonicalId": "2136995950824673692",
@@ -880,16 +939,21 @@
     "2136996318010884315": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388",
     "2137031908076986797": "5b290d492b409bd5630a068c0f77f493ee3834da6e3b920462fe8bab48d1ed13",
     "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d",
-    "2137338978378641753": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd"
+    "2137338978378641753": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd",
+    "2137685978311720999": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+    "2137714741552595054": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+    "2137716780995125550": "0a07a1d6d05768bb8d4059c52b45c0849c0f498785510acb949dd483e46eb236",
+    "2137718503365054966": "81f31ed1bb4e56bc336cf6a9bcc64f22a3cb27a7bbe6e6598a4a6e9811d04c4b"
   },
   "latestObservedPost": {
-    "id": "2137338978378641753",
-    "canonicalId": "2137338978378641753",
+    "id": "2137718503365054966",
+    "canonicalId": "2137718503365054966",
+    "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+    "createdAt": "2026-12-29T01:13:02.000Z",
+    "url": "https://x.com/thsottiaux/status/2137718503365054966",
+    "media": [],
     "authorUsername": "thsottiaux",
-    "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
-    "createdAt": "2026-12-28T00:04:56.000Z",
-    "url": "https://x.com/thsottiaux/status/2137338978378641753",
-    "media": []
+    "replyToId": "2137716780995125550"
   },
   "eventParserVersion": 6,
   "announcementSeen": {
@@ -6343,6 +6407,43 @@
       "url": "https://x.com/thsottiaux/status/2137338978378641753",
       "media": [],
       "authorUsername": "thsottiaux"
+    },
+    "2137685978311720999": {
+      "id": "2137685978311720999",
+      "canonicalId": "2137685978311720999",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "createdAt": "2026-12-28T23:03:48.000Z",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2137714741552595054": {
+      "id": "2137714741552595054",
+      "canonicalId": "2137714741552595054",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "createdAt": "2026-12-29T00:58:05.000Z",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2137716780995125550": {
+      "id": "2137716780995125550",
+      "canonicalId": "2137716780995125550",
+      "text": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how deep the token rabbit hole goes. And teach you a thing or two about task efficiency while we're at it.",
+      "createdAt": "2026-12-29T01:06:12.000Z",
+      "url": "https://x.com/thsottiaux/status/2137716780995125550",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2137718503365054966": {
+      "id": "2137718503365054966",
+      "canonicalId": "2137718503365054966",
+      "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+      "createdAt": "2026-12-29T01:13:02.000Z",
+      "url": "https://x.com/thsottiaux/status/2137718503365054966",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "replyToId": "2137716780995125550"
     }
   },
   "contextVersion": 1

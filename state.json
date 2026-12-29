@@ -3,11 +3,11 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2137718503365054966",
-  "lastCheckedAt": "2026-12-29T09:59:35.033Z",
-  "lastSuccessAt": "2026-12-29T09:59:35.033Z",
-  "lastRunStatus": "failed-1",
-  "postsScanned": 544,
+  "sinceId": "2138024890246799435",
+  "lastCheckedAt": "2026-12-29T23:01:44.624Z",
+  "lastSuccessAt": "2026-12-29T23:01:44.624Z",
+  "lastRunStatus": "checked-2-posts",
+  "postsScanned": 546,
   "matches": [
     {
       "id": "2137714741552595054",
@@ -943,17 +943,18 @@
     "2137685978311720999": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
     "2137714741552595054": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
     "2137716780995125550": "0a07a1d6d05768bb8d4059c52b45c0849c0f498785510acb949dd483e46eb236",
-    "2137718503365054966": "81f31ed1bb4e56bc336cf6a9bcc64f22a3cb27a7bbe6e6598a4a6e9811d04c4b"
+    "2137718503365054966": "81f31ed1bb4e56bc336cf6a9bcc64f22a3cb27a7bbe6e6598a4a6e9811d04c4b",
+    "2137980066672112019": "4bc0540da3fc503bc401997d005f60383cd0847f4de8b2b75f63f31e8318510e",
+    "2138024890246799435": "246346bab5d69558ecb689c3fbafc740ebb9ecf9614186ea28cabb9f22c569ab"
   },
   "latestObservedPost": {
-    "id": "2137718503365054966",
-    "canonicalId": "2137718503365054966",
-    "authorUsername": "thsottiaux",
-    "replyToId": "2137716780995125550",
-    "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
-    "createdAt": "2026-12-29T01:13:02.000Z",
-    "url": "https://x.com/thsottiaux/status/2137718503365054966",
-    "media": []
+    "id": "2138024890246799435",
+    "canonicalId": "2138024890246799435",
+    "text": "@AdamHoltererer Need this for groceries",
+    "createdAt": "2026-12-29T21:30:31.000Z",
+    "url": "https://x.com/thsottiaux/status/2138024890246799435",
+    "media": [],
+    "authorUsername": "thsottiaux"
   },
   "eventParserVersion": 6,
   "announcementSeen": {
@@ -6444,6 +6445,24 @@
       "media": [],
       "authorUsername": "thsottiaux",
       "replyToId": "2137716780995125550"
+    },
+    "2137980066672112019": {
+      "id": "2137980066672112019",
+      "canonicalId": "2137980066672112019",
+      "text": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
+      "createdAt": "2026-12-29T18:32:24.000Z",
+      "url": "https://x.com/thsottiaux/status/2137980066672112019",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138024890246799435": {
+      "id": "2138024890246799435",
+      "canonicalId": "2138024890246799435",
+      "text": "@AdamHoltererer Need this for groceries",
+      "createdAt": "2026-12-29T21:30:31.000Z",
+      "url": "https://x.com/thsottiaux/status/2138024890246799435",
+      "media": [],
+      "authorUsername": "thsottiaux"
     }
   },
   "contextVersion": 1

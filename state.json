@@ -6,7 +6,7 @@
   "sinceId": "2138024890246799435",
   "lastCheckedAt": "2026-12-29T23:01:44.624Z",
   "lastSuccessAt": "2026-12-29T23:01:44.624Z",
-  "lastRunStatus": "checked-2-posts",
+  "lastRunStatus": "failed-1",
   "postsScanned": 546,
   "matches": [
     {
@@ -950,11 +950,11 @@
   "latestObservedPost": {
     "id": "2138024890246799435",
     "canonicalId": "2138024890246799435",
+    "authorUsername": "thsottiaux",
     "text": "@AdamHoltererer Need this for groceries",
     "createdAt": "2026-12-29T21:30:31.000Z",
     "url": "https://x.com/thsottiaux/status/2138024890246799435",
-    "media": [],
-    "authorUsername": "thsottiaux"
+    "media": []
   },
   "eventParserVersion": 6,
   "announcementSeen": {

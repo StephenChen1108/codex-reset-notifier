@@ -3,12 +3,42 @@
   "username": "thsottiaux",
   "keyword": "reset",
   "userId": "1953337039510003712",
-  "sinceId": "2138024890246799435",
-  "lastCheckedAt": "2026-12-29T23:01:44.624Z",
-  "lastSuccessAt": "2026-12-29T23:01:44.624Z",
-  "lastRunStatus": "failed-1",
-  "postsScanned": 546,
+  "sinceId": "2139257967505821772",
+  "lastCheckedAt": "2027-01-02T10:09:07.599Z",
+  "lastSuccessAt": "2027-01-02T10:09:07.599Z",
+  "lastRunStatus": "checked-39-posts",
+  "postsScanned": 585,
   "matches": [
+    {
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "canonicalId": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "createdAt": "2026-12-31T04:13:28.000Z",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "detectedAt": "2027-01-02T10:09:07.598Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
+          "time": {
+            "kind": "date",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "channels": [
+        "feishu",
+        "github-actions"
+      ],
+      "notifiedAt": "2027-01-02T10:09:07.606Z"
+    },
     {
       "id": "2137714741552595054",
       "canonicalId": "2137714741552595054",
@@ -945,16 +975,55 @@
     "2137716780995125550": "0a07a1d6d05768bb8d4059c52b45c0849c0f498785510acb949dd483e46eb236",
     "2137718503365054966": "81f31ed1bb4e56bc336cf6a9bcc64f22a3cb27a7bbe6e6598a4a6e9811d04c4b",
     "2137980066672112019": "4bc0540da3fc503bc401997d005f60383cd0847f4de8b2b75f63f31e8318510e",
-    "2138024890246799435": "246346bab5d69558ecb689c3fbafc740ebb9ecf9614186ea28cabb9f22c569ab"
+    "2138024890246799435": "246346bab5d69558ecb689c3fbafc740ebb9ecf9614186ea28cabb9f22c569ab",
+    "2138064766333804799": "6f3f81f0ebff8168e4beda20755b32deaf3227b10642aac6a266adc7bc4a334a",
+    "2138086935554113935": "236048a8ce8b3a96db7a3de154e7bdde21b8547b60b112e8a9d830f1d83f7140",
+    "2138087855608275015": "22bcd4f27dcc3cafd12886aacc1dcc26c9bbb2b479604c7251beb23381f10e8c",
+    "2138183421675569180": "a32e25d80d219ad5301b244a626132a7105fffcaf02a957c7767c7947c3ef5cb",
+    "2138184585750180332": "92d37eada460e333e21ad97c3516d3d33c79d17fd516fa2d50f240cc966140bf",
+    "2138187410047631381": "d9a0188fdacea8d9364b2a4f20c29302b2fdde073783c75a876112341a5235fc",
+    "2138391202001297668": "e92c08abcf5bf48758c0a19e62db05e97197477cdd8c9d40859d3757931bf4c6",
+    "2138391633905508386": "a6ca3e434b7f40fd166d9da359df4648fd087cd662f9799b4da78b6266901088",
+    "2138392508099121291": "69a5dfeae3a30ae006dcfbd86f33aeb4939be113ea4dce59f453ecf3a5a13556",
+    "2138396989427707926": "552e65ff313bebb90459a08f1cb13a7d34483f253dc893fe6ea81b8105a60bfe",
+    "2138400778054504849": "b589123eeaa2b299dc8f29065a56a8791270b947c9814a70f608154a39ad7a7e",
+    "2138401327361507837": "aec496f230e24375140e7644f7b7eebbeb409f86e8246ec2a9e2e28ca4568ade",
+    "2138418160546218012": "8cb1e0e1117e455c37eb4908635b8c894bd837b38d2dded47f6c04c3860ad842",
+    "2138427656140116438": "5e63f90224ce604bbf7adc0dee25377f552d0be37e7e60f64408e50ec5be4c2a",
+    "2138433617319936035": "38c46c76d7c14558666d165bb85ec4a66c4468e02697691c2a3655e9a55c3901",
+    "2138435659216089127": "0a43d9175dc729f99f0023f912a98856f6869030424af4ade9138e18cde2994a",
+    "2138488687654748540": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+    "2138490146693820855": "25c76f0eb4bbd5507eff91f6400ee7623068aa4b4ca2a755179aca7ae6233028",
+    "2138509638547222619": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
+    "2138509895813218755": "bfed9c19c1179e1641c2c66f152b1c4a0a2eda117cdc7d53177604e1472dc3bb",
+    "2138543053027909717": "313063e455b13601f699044639d2fce47b5f39256162e3d54bd4dac3ef4546aa",
+    "2138705110570336332": "a35828eaf96f6b5b8bc5059b1e125fdcc98ddca0bdbda4cec32ee17d0d211c74",
+    "2138705787627417750": "b590c9e29980ad2034500f86a08517fbbd13d4353a11c2641657f6239c23dd90",
+    "2138708920264990785": "e322a07ee9818aab8cd37c255073764c15fcf055fadd6dadf62fdb53a027a74a",
+    "2138759663550452084": "0e87d97d8ffa2b6b55c09b19c83159b92687f4b3f4944d904ffd5e7ccf8ad563",
+    "2138805081932001443": "bd37923a8dc2bea099d82e6051d9b92e3b3d9e4f464f25ca4b93bf95843369f1",
+    "2138859167104557308": "6924b20b3268b17c15945d69dcc6d1c71f04073a9b95b013c7a4d25f5cd1eebc",
+    "2138862147052646419": "6957375d5694f6a3fcf2cb3c370c28814267c1a8abd1d49abed31678e062fb97",
+    "2138880492208574536": "f3e7670a888eb84de5df79cab0af07a0434a395ee67a4010d5a640891c24a324",
+    "2138880616880095266": "4e965c9f79ed5e14b91670073f64eaba02204228d1822a6bf1e4304c2d2a2d56",
+    "2138881242385063951": "86123072f1f16d98c26b0bc9376a8e055319b836cae3e35f678502d5be25d87a",
+    "2138919977566765506": "5b46265e62e5c91de61680ce2c9d85ea091ac19a04d4225097141314dd7dd88a",
+    "2139094543618515440": "b316b3c2c38aa0c4ed150edbe5209261f85fb89385e935759aeebb91ae36490d",
+    "2139094703127871618": "c7ac821fde521a4e01ec4b4b1ab787e671e268f9259662650f53e96f5b7deb59",
+    "2139094921131041121": "c93eaf9d1f5e676fcc577724fa3166c62ed9c30422540a6b73fdec7634b22d28",
+    "2139126415882944938": "22f36d25086c7b0a06e6c3a74820fa788c7b20fe116d1a4841a9059eb46db82f",
+    "2139132536202920400": "b8723d41255911ee9ecf2014682c1f4c33488385f6e322b371f39ab4c150fb0b",
+    "2139179427842183326": "554d7708986f0a2243c385b22ae0c390f83be2fae7ad0597b519cb8358c57dfb",
+    "2139257967505821772": "fb656ee70745e231186cba24b4c5aced5e12705299b077f9b586bd03d347ccc2"
   },
   "latestObservedPost": {
-    "id": "2138024890246799435",
-    "canonicalId": "2138024890246799435",
-    "authorUsername": "thsottiaux",
-    "text": "@AdamHoltererer Need this for groceries",
-    "createdAt": "2026-12-29T21:30:31.000Z",
-    "url": "https://x.com/thsottiaux/status/2138024890246799435",
-    "media": []
+    "id": "2139257967505821772",
+    "canonicalId": "2139257967505821772",
+    "text": "What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+    "createdAt": "2027-01-02T07:10:19.000Z",
+    "url": "https://x.com/thsottiaux/status/2139257967505821772",
+    "media": [],
+    "authorUsername": "thsottiaux"
   },
   "eventParserVersion": 6,
   "announcementSeen": {
@@ -6461,6 +6530,369 @@
       "text": "@AdamHoltererer Need this for groceries",
       "createdAt": "2026-12-29T21:30:31.000Z",
       "url": "https://x.com/thsottiaux/status/2138024890246799435",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138064766333804799": {
+      "id": "2138064766333804799",
+      "canonicalId": "2138064766333804799",
+      "text": "When is a good time?",
+      "createdAt": "2026-12-30T00:08:58.000Z",
+      "url": "https://x.com/thsottiaux/status/2138064766333804799",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138086935554113935": {
+      "id": "2138086935554113935",
+      "canonicalId": "2138086935554113935",
+      "text": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+      "createdAt": "2026-12-30T01:37:03.000Z",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "quotedPostId": "2138064766333804799"
+    },
+    "2138087855608275015": {
+      "id": "2138087855608275015",
+      "canonicalId": "2138087855608275015",
+      "text": "@Orion_DesignsX ok",
+      "createdAt": "2026-12-30T01:40:43.000Z",
+      "url": "https://x.com/thsottiaux/status/2138087855608275015",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138183421675569180": {
+      "id": "2138183421675569180",
+      "canonicalId": "2138183421675569180",
+      "text": "@VictorTaelin Hey Taelin. Let’s get you set up. See DM",
+      "createdAt": "2026-12-30T08:00:27.000Z",
+      "url": "https://x.com/thsottiaux/status/2138183421675569180",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138184585750180332": {
+      "id": "2138184585750180332",
+      "canonicalId": "2138184585750180332",
+      "text": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
+      "createdAt": "2026-12-30T08:05:05.000Z",
+      "url": "https://x.com/thsottiaux/status/2138184585750180332",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138187410047631381": {
+      "id": "2138187410047631381",
+      "canonicalId": "2138187410047631381",
+      "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
+      "createdAt": "2026-12-30T08:16:18.000Z",
+      "url": "https://x.com/thsottiaux/status/2138187410047631381",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138391202001297668": {
+      "id": "2138391202001297668",
+      "canonicalId": "2138391202001297668",
+      "text": "@Economist9527 @ChatGPT @OpenAI @OpenAIDevs Really stunning. Sad you can't ride the bikes.",
+      "createdAt": "2026-12-30T21:46:06.000Z",
+      "url": "https://x.com/thsottiaux/status/2138391202001297668",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138391633905508386": {
+      "id": "2138391633905508386",
+      "canonicalId": "2138391633905508386",
+      "text": "@rileybrown Team has been super hard at it. Improved a lot over the last month. Tell us if there is more you think we should push on, there are still two days in 2026.",
+      "createdAt": "2026-12-30T21:47:49.000Z",
+      "url": "https://x.com/thsottiaux/status/2138391633905508386",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138392508099121291": {
+      "id": "2138392508099121291",
+      "canonicalId": "2138392508099121291",
+      "text": "@jxnlco Do you need to @ tag?",
+      "createdAt": "2026-12-30T21:51:17.000Z",
+      "url": "https://x.com/thsottiaux/status/2138392508099121291",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138396989427707926": {
+      "id": "2138396989427707926",
+      "canonicalId": "2138396989427707926",
+      "text": "@RichardAGetz We use Luna for generating the titles and other small tasks that are unrelated to your main agent and its functioning.",
+      "createdAt": "2026-12-30T22:09:06.000Z",
+      "url": "https://x.com/thsottiaux/status/2138396989427707926",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138400778054504849": {
+      "id": "2138400778054504849",
+      "canonicalId": "2138400778054504849",
+      "text": "@buildwithrajath Thank you codex",
+      "createdAt": "2026-12-30T22:24:09.000Z",
+      "url": "https://x.com/thsottiaux/status/2138400778054504849",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138401327361507837": {
+      "id": "2138401327361507837",
+      "canonicalId": "2138401327361507837",
+      "text": "@ishuagra02 Just chit chatting with Taelin to see how we can help. But let's get you 100k followers shall we",
+      "createdAt": "2026-12-30T22:26:20.000Z",
+      "url": "https://x.com/thsottiaux/status/2138401327361507837",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138418160546218012": {
+      "id": "2138418160546218012",
+      "canonicalId": "2138418160546218012",
+      "text": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+      "createdAt": "2026-12-30T23:33:14.000Z",
+      "url": "https://x.com/thsottiaux/status/2138418160546218012",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138427656140116438": {
+      "id": "2138427656140116438",
+      "canonicalId": "2138427656140116438",
+      "text": "@TimJayas Not today, not today",
+      "createdAt": "2026-12-31T00:10:57.000Z",
+      "url": "https://x.com/thsottiaux/status/2138427656140116438",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138433617319936035": {
+      "id": "2138433617319936035",
+      "canonicalId": "2138433617319936035",
+      "text": "@threejs Three.js 🤜 🤛 Codex\n\n(sound on, headphones even better) https://t.co/aVj84BVFya",
+      "createdAt": "2026-12-31T00:34:39.000Z",
+      "url": "https://x.com/thsottiaux/status/2138433617319936035",
+      "media": [
+        {
+          "mediaKey": "2138433202834575360",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138433202834575360/vid/avc1/1870x918/ifhE_v1MaC4a9jA4.mp4?tag=29",
+          "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2138433202834575360/img/Zy0417xh4KUyiB6g.jpg",
+          "altText": null
+        }
+      ],
+      "authorUsername": "thsottiaux"
+    },
+    "2138435659216089127": {
+      "id": "2138435659216089127",
+      "canonicalId": "2138435659216089127",
+      "text": "@itssotsot OpenAI",
+      "createdAt": "2026-12-31T00:42:46.000Z",
+      "url": "https://x.com/thsottiaux/status/2138435659216089127",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138488687654748540": {
+      "id": "2138488687654748540",
+      "canonicalId": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "createdAt": "2026-12-31T04:13:28.000Z",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138490146693820855": {
+      "id": "2138490146693820855",
+      "canonicalId": "2138490146693820855",
+      "text": "@LDT0545 it’s okay tobi",
+      "createdAt": "2026-12-31T04:19:16.000Z",
+      "url": "https://x.com/thsottiaux/status/2138490146693820855",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138509638547222619": {
+      "id": "2138509638547222619",
+      "canonicalId": "2138509638547222619",
+      "text": "@Cowsep Tomorrow = Reset",
+      "createdAt": "2026-12-31T05:36:44.000Z",
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138509895813218755": {
+      "id": "2138509895813218755",
+      "canonicalId": "2138509895813218755",
+      "text": "@Cowsep Also, used to love watching your stream. Thanks for all the great hours of fun.",
+      "createdAt": "2026-12-31T05:37:45.000Z",
+      "url": "https://x.com/thsottiaux/status/2138509895813218755",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "replyToId": "2138509638547222619"
+    },
+    "2138543053027909717": {
+      "id": "2138543053027909717",
+      "canonicalId": "2138543053027909717",
+      "text": "@rileybrown @OpenAI @JustinBleuel Dream team",
+      "createdAt": "2026-12-31T07:49:30.000Z",
+      "url": "https://x.com/thsottiaux/status/2138543053027909717",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138705110570336332": {
+      "id": "2138705110570336332",
+      "canonicalId": "2138705110570336332",
+      "text": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+      "createdAt": "2026-12-31T18:33:28.000Z",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138705787627417750": {
+      "id": "2138705787627417750",
+      "canonicalId": "2138705787627417750",
+      "text": "@danyafobead This is not the right time for jokes, but it is a good one.",
+      "createdAt": "2026-12-31T18:36:09.000Z",
+      "url": "https://x.com/thsottiaux/status/2138705787627417750",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138708920264990785": {
+      "id": "2138708920264990785",
+      "canonicalId": "2138708920264990785",
+      "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
+      "createdAt": "2026-12-31T18:48:36.000Z",
+      "url": "https://x.com/thsottiaux/status/2138708920264990785",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138759663550452084": {
+      "id": "2138759663550452084",
+      "canonicalId": "2138759663550452084",
+      "text": "5pm PST",
+      "createdAt": "2026-12-31T22:10:14.000Z",
+      "url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138805081932001443": {
+      "id": "2138805081932001443",
+      "canonicalId": "2138805081932001443",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "createdAt": "2027-01-01T01:10:43.000Z",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "quotedPostId": "2138759663550452084"
+    },
+    "2138859167104557308": {
+      "id": "2138859167104557308",
+      "canonicalId": "2138859167104557308",
+      "text": "@lpolovets It’s been a pretty expensive but fun week",
+      "createdAt": "2027-01-01T04:45:38.000Z",
+      "url": "https://x.com/thsottiaux/status/2138859167104557308",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138862147052646419": {
+      "id": "2138862147052646419",
+      "canonicalId": "2138862147052646419",
+      "text": "@mridultharejaa Keep the mystery alive",
+      "createdAt": "2027-01-01T04:57:28.000Z",
+      "url": "https://x.com/thsottiaux/status/2138862147052646419",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138880492208574536": {
+      "id": "2138880492208574536",
+      "canonicalId": "2138880492208574536",
+      "text": "@stephendayai Update on deletion, we've gone through the setup and have started batch deletion. This will take an estimate of 5 days to complete at current pace and we're looking at ways to speed it up.",
+      "createdAt": "2027-01-01T06:10:22.000Z",
+      "url": "https://x.com/thsottiaux/status/2138880492208574536",
+      "media": [],
+      "authorUsername": "thsottiaux",
+      "replyToId": "2138708920264990785"
+    },
+    "2138880616880095266": {
+      "id": "2138880616880095266",
+      "canonicalId": "2138880616880095266",
+      "text": "@LH You're supposed to use 6.3",
+      "createdAt": "2027-01-01T06:10:52.000Z",
+      "url": "https://x.com/thsottiaux/status/2138880616880095266",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138881242385063951": {
+      "id": "2138881242385063951",
+      "canonicalId": "2138881242385063951",
+      "text": "@KritiDiaries Hello, feedback please.",
+      "createdAt": "2027-01-01T06:13:21.000Z",
+      "url": "https://x.com/thsottiaux/status/2138881242385063951",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2138919977566765506": {
+      "id": "2138919977566765506",
+      "canonicalId": "2138919977566765506",
+      "text": "@davis7 Theo started a lab?",
+      "createdAt": "2027-01-01T08:47:16.000Z",
+      "url": "https://x.com/thsottiaux/status/2138919977566765506",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2139094543618515440": {
+      "id": "2139094543618515440",
+      "canonicalId": "2139094543618515440",
+      "text": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+      "createdAt": "2027-01-01T20:20:56.000Z",
+      "url": "https://x.com/thsottiaux/status/2139094543618515440",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2139094703127871618": {
+      "id": "2139094703127871618",
+      "canonicalId": "2139094703127871618",
+      "text": "@gabriel1 Tell me more. What are you hoping for more specifically?",
+      "createdAt": "2027-01-01T20:21:34.000Z",
+      "url": "https://x.com/thsottiaux/status/2139094703127871618",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2139094921131041121": {
+      "id": "2139094921131041121",
+      "canonicalId": "2139094921131041121",
+      "text": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+      "createdAt": "2027-01-01T20:22:26.000Z",
+      "url": "https://x.com/thsottiaux/status/2139094921131041121",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2139126415882944938": {
+      "id": "2139126415882944938",
+      "canonicalId": "2139126415882944938",
+      "text": "@JamesPoetzscher I suspect that you suspect without knowing much",
+      "createdAt": "2027-01-01T22:27:35.000Z",
+      "url": "https://x.com/thsottiaux/status/2139126415882944938",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2139132536202920400": {
+      "id": "2139132536202920400",
+      "canonicalId": "2139132536202920400",
+      "text": "@nishffx We’re having a look. Also see DM",
+      "createdAt": "2027-01-01T22:51:54.000Z",
+      "url": "https://x.com/thsottiaux/status/2139132536202920400",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2139179427842183326": {
+      "id": "2139179427842183326",
+      "canonicalId": "2139179427842183326",
+      "text": "@mattyp Is that a Google model you're inhaling?",
+      "createdAt": "2027-01-02T01:58:14.000Z",
+      "url": "https://x.com/thsottiaux/status/2139179427842183326",
+      "media": [],
+      "authorUsername": "thsottiaux"
+    },
+    "2139257967505821772": {
+      "id": "2139257967505821772",
+      "canonicalId": "2139257967505821772",
+      "text": "What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+      "createdAt": "2027-01-02T07:10:19.000Z",
+      "url": "https://x.com/thsottiaux/status/2139257967505821772",
       "media": [],
       "authorUsername": "thsottiaux"
     }

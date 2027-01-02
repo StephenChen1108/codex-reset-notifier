@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T02:57:40.303Z",
+  "updatedAt": "2027-01-02T10:09:07.619Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-29T23:01:44.624Z",
-    "lastSuccessAt": "2026-12-29T23:01:44.624Z",
-    "lastRunStatus": "failed-1"
+    "lastCheckedAt": "2027-01-02T10:09:07.599Z",
+    "lastSuccessAt": "2027-01-02T10:09:07.599Z",
+    "lastRunStatus": "checked-39-posts"
   },
   "latestObservedPost": {
-    "id": "2138024890246799435",
-    "text": "@AdamHoltererer Need this for groceries",
-    "url": "https://x.com/thsottiaux/status/2138024890246799435",
-    "postCreatedAt": "2026-12-29T21:30:31.000Z"
+    "id": "2139257967505821772",
+    "text": "What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+    "url": "https://x.com/thsottiaux/status/2139257967505821772",
+    "postCreatedAt": "2027-01-02T07:10:19.000Z"
   },
   "latest": {
     "reset": {
-      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
-      "id": "2137714741552595054",
-      "text": "@mgeorgi We will reset again tomorrow",
-      "url": "https://x.com/thsottiaux/status/2137714741552595054",
-      "postCreatedAt": "2026-12-29T00:58:05.000Z",
-      "detectedAt": "2026-12-29T02:35:14.294Z",
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "postCreatedAt": "2026-12-31T04:13:28.000Z",
+      "detectedAt": "2027-01-02T10:09:07.598Z",
       "events": [
         {
           "type": "reset",
           "status": "scheduled",
-          "evidence": "@mgeorgi We will reset again tomorrow",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
           "time": {
             "kind": "date",
-            "start": "2026-12-29T08:58:05.000Z",
-            "end": "2026-12-30T08:58:05.000Z",
-            "evidence": "tomorrow",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
             "note": "按配置假设原文时区为 America/Los_Angeles"
           }
         }
@@ -71,6 +71,32 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "postCreatedAt": "2026-12-31T04:13:28.000Z",
+      "detectedAt": "2027-01-02T10:09:07.598Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
+          "time": {
+            "kind": "date",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "deliveryChannels": [
+        "feishu"
+      ],
+      "origin": "live"
+    },
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
       "id": "2137714741552595054",
